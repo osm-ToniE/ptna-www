@@ -46,7 +46,7 @@
                 <td class="message-image"></td>
             </tr>
             <tr class="message-tablerow">
-                <td class="message-text">&#039;%s&#039; = &#039;%s&#039; is set but neither &#039;%s&#039; nor &#039;%s&#039; is set: consider setting one of them as they provide additional information about stops (their names, sequence and locations).</td>
+                <td class="message-text">&#039;%s&#039; = &#039;%s&#039; est défini, mais ni &#039;%s&#039; ni &#039;%s&#039; ne le sont: définir l&#039;un des deux permettrait d&#039;avoir des informations additionnelles sur les arrêts (noms, séquences, emplacements).</td>
                 <td class="message-type">Notes</td>
                 <td class="message-option"></td>
                 <td class="message-description"></td>
@@ -702,7 +702,7 @@
                 <td class="message-image"></td>
             </tr>
             <tr class="message-tablerow">
-                <td class="message-text">Ligne : l&#039;attribut &#039;route_ref&#039; = &#039;%s&#039; de cet arrêt ne comprend pas l&#039;attribut &#039;ref&#039; = &#039;%s&#039; de cette ligne %s</td>
+                <td class="message-text">Ligne : l&#039;attribut &#039;route_ref&#039; = &#039;%s&#039; de cet arrêt ne comprend pas l&#039;attribut &#039;ref&#039; = &#039;%s&#039; de cette ligne</td>
                 <td class="message-type">Erreurs</td>
                 <td class="message-option">check-route-ref</td>
                 <td class="message-description"></td>

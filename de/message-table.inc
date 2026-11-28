@@ -62,7 +62,7 @@
                 <td class="message-image"></td>
             </tr>
             <tr class="message-tablerow">
-                <td class="message-text">&#039;%s&#039; = &#039;%s&#039; is set but neither &#039;%s&#039; nor &#039;%s&#039; is set: consider setting one of them as they provide additional information about stops (their names, sequence and locations).</td>
+                <td class="message-text">&#039;%s&#039; = &#039;%s&#039; ist gesetzt aber weder &#039;%s&#039; noch &#039;%s&#039; ist gesetzt: setzte einen von beiden, da diese weitere Informationen über Haltestellen liefern (Namen, Reihenfolge und Positionen).</td>
                 <td class="message-type">Anmerkungen</td>
                 <td class="message-option"></td>
                 <td class="message-description"></td>
@@ -1430,7 +1430,7 @@
                 <td class="message-image"></td>
             </tr>
             <tr class="message-tablerow">
-                <td class="message-text">Route: &#039;route_ref&#039; = &#039;%s&#039; der Haltestelle enthält nicht den &#039;ref&#039; = &#039;%s&#039; Wert dieser Route%s</td>
+                <td class="message-text">Route: &#039;route_ref&#039; = &#039;%s&#039; der Haltestelle enthält nicht den &#039;ref&#039; = &#039;%s&#039; Wert dieser Route</td>
                 <td class="message-type">Fehler</td>
                 <td class="message-option">check-route-ref</td>
                 <td class="message-description"></td>

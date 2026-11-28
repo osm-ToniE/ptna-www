@@ -1262,7 +1262,7 @@
                 <td class="message-image"></td>
             </tr>
             <tr class="message-tablerow">
-                <td class="message-text">Route: &#039;route_ref&#039; = &#039;%s&#039; of stop does not include &#039;ref&#039; = &#039;%s&#039; value of this route%s</td>
+                <td class="message-text">Route: &#039;route_ref&#039; = &#039;%s&#039; of stop does not include &#039;ref&#039; = &#039;%s&#039; value of this route</td>
                 <td class="message-type">Błędy</td>
                 <td class="message-option">check-route-ref</td>
                 <td class="message-description"></td>
