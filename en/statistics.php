@@ -5,8 +5,9 @@
 <?php $title="Statistics"; include('html-head.inc'); ?>
 
 <?php
+    include('../script/globals.php'    );
     include('../script/parse-query.php');
-    include('../script/statistics.php');
+    include('../script/statistics.php' );
     ?>
 
     <body>

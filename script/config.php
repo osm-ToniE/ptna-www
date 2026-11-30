@@ -1,6 +1,7 @@
 <?php
+    include_once('../script/globals.php'    );
     include_once('../script/parse-query.php');
-    include_once('../script/details.php');
+    include_once('../script/details.php'    );
 
     $options_hash  = [];
 
