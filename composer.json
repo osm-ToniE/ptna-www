@@ -1,0 +1,6 @@
+{
+    "require": {
+        "symfony/translation": "^6.4",
+        "symfony/yaml": "^6.4"
+    }
+}

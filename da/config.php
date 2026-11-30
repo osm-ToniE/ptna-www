@@ -2,7 +2,7 @@
 <!DOCTYPE html>
 <html lang="da">
 
-<?php $title="Configuration"; include('html-head.inc'); ?>
+<?php require_once($_SERVER["DOCUMENT_ROOT"] . "/translator.inc"); $t = ptna_translator(__DIR__); $title = $t->trans("configuration"); include('html-head.inc'); ?>
 
 <?php include('../script/config.php'); ?>
 
@@ -15,14 +15,14 @@
 <?php include "header.inc" ?>
 
         <nav id="navigation">
-            <h2 id="de">Konfigurationsdetaljer <?php if ( $found ) { printf( "til %s", $network ); } ?></h2>
+            <h2 id="de"><?php if ( $found ) { echo $t->trans('configuration_details_for', ['%network%' => $network]); } else { echo $t->trans('configuration_details'); } ?></h2>
             <ul>
-                <li><a href="#overpass-api">Overpass-API-forespørgsel</a></li>
-                <li><a href="#options">Analysemuligheder</a></li>
-                <li><a href="#discussion">Diskussion</a>
+                <li><a href="#overpass-api"><?= $t->trans('overpass_query') ?></a></li>
+                <li><a href="#options"><?= $t->trans('analysis_options') ?></a></li>
+                <li><a href="#discussion"><?= $t->trans('discussion') ?></a>
                     <ul>
-                        <li><a href="#discussion-ptna">Generel diskussion for PTNA</a></li>
-                        <li><a href="#discussion-network">Diskussion til denne analyse</a></li>
+                        <li><a href="#discussion-ptna"><?= $t->trans('discussion_ptna') ?></a></li>
+                        <li><a href="#discussion-network"><?= $t->trans('discussion_network') ?></a></li>
                     </ul>
                 </li>
              </ul>
@@ -32,7 +32,7 @@
 
         <main id="main" class="results">
 
-            <h2 id="overpass-api">Overpass-API-forespørgsel</h2>
+            <h2 id="overpass-api"><?= $t->trans('overpass_query') ?></h2>
             <div class="indent">
 
                 <p>
@@ -60,7 +60,7 @@
 
             <hr />
 
-            <h2 id="options">Analysemuligheder</h2>
+            <h2 id="options"><?= $t->trans('analysis_options') ?></h2>
             <div class="indent">
 
                 <p>
@@ -71,8 +71,8 @@
                 <table id="message-table">
                     <thead>
                         <tr class="message-tableheaderrow">
-                            <th class="message-text">Mulighed</th>
-                            <th class="message-option">Værdi</th>
+                            <th class="message-text"><?= $t->trans('option') ?></th>
+                            <th class="message-option"><?= $t->trans('value') ?></th>
                         </tr>
                     </thead>
                     <tbody>
@@ -83,13 +83,13 @@
 
             <hr />
 
-            <h2 id="discussion">Diskussion</h2>
+            <h2 id="discussion"><?= $t->trans('discussion') ?></h2>
             <div class="indent">
 
                 <p>
                 </p>
 
-                <h3 id="discussion-ptna">Generel diskussion for PTNA</h3>
+                <h3 id="discussion-ptna"><?= $t->trans('discussion_ptna') ?></h3>
                 <div class="indent">
 
                     <p>
@@ -103,7 +103,7 @@
                     </p>
                 </div>
 
-                <h3 id="discussion-network">Diskussion til denne analyse</h3>
+                <h3 id="discussion-network"><?= $t->trans('discussion_network') ?></h3>
                 <div class="indent">
 
                     <p>

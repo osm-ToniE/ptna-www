@@ -16,10 +16,18 @@ All of this is published per country/network under [`results/`](results).
 
 ## Quick start
 
-This is a PHP-based website. To run it locally you need a PHP-enabled web server, e.g.:
+This is a PHP-based website. To run it locally you need PHP and [Composer](https://getcomposer.org/).
+
+Install the PHP dependencies ([`symfony/translation`](https://symfony.com/doc/current/translation.html) and `symfony/yaml`) into `vendor/`:
+
+```sh
+composer install
+```
+
+Then start a PHP-enabled web server, e.g.:
 
 ```sh
 php -S localhost:8000
 ```
 
-Then open `http://localhost:8000/` in your browser.
+and open `http://localhost:8000/` in your browser.

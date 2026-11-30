@@ -1,0 +1,7 @@
+configuration_details: "Détails de configuration"
+configuration_details_for: "Détails de configuration pour %network%"
+overpass_query: "Requête Overpass-API"
+analysis_options: "Options d'analyse"
+discussion_ptna: "Discussion générale sur le PTNA"
+discussion_network: "Discussion pour cette analyse"
+value: "Valeur"
