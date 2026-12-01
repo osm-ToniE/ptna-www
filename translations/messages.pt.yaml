@@ -20,3 +20,8 @@ results_intro_2: "A coluna \"Últimas alterações\" redireciona a uma página H
 footer_osm_data: "Todos os dados geográficos <a href=\"https://www.openstreetmap.org/copyright\">© Colaboradores do OpenStreetMap</a>."
 footer_license: "Este programa é um software livre: você pode redistribuí-lo e/ou modificá-lo sob os termos da <a href=\"https://www.gnu.org/licenses/gpl.html\">3ª versão de 29 de junho de 2007 da Licença Pública Geral GNU</a>, conforme publicado pela Free Software Foundation, seja a versão 3 da Licença, ou (a seu critério) qualquer versão posterior. O código deste programa está disponível no <a href=\"https://github.com/osm-ToniE\">GitHub</a>."
 footer_overpass: "PTNA usa o <a href=\"https://wiki.openstreetmap.org/wiki/Overpass_API\" title=\"Overpass-API\">Overpass-API</a> para baixar dados do OSM."
+header_tagline: "Análise Estática para OpenStreetMap"
+header_home: "Início"
+header_contact: "Contato"
+header_imprint: "Impressão"
+header_privacy: "Política de privacidade"

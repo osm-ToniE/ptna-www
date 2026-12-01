@@ -1,2 +1,5 @@
 configuration: "Configuratie"
 configuration_in_progress: "Configuratie wordt voorbereid"
+header_tagline: "Statische analyse voor OpenStreetMap"
+header_imprint: "Opdruk"
+header_privacy: "Privacyverklaring"
