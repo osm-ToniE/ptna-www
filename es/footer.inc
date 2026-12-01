@@ -1,16 +1,13 @@
+<?php require_once($_SERVER["DOCUMENT_ROOT"] . "/translator.inc"); $tf = ptna_translator(__DIR__); ?>
         <footer id="footer-es" class="clearing">
             <p>
-                Todos los datos geográficos <a href="https://www.openstreetmap.org/copyright">© colaboradores de OpenStreetMap</a>.
+                <?= $tf->trans('footer_osm_data') ?>
             </p>
             <p>
-                Este programa es software libre: puede redistribuirlo y / o modificarlo bajo los términos de la <a href="https://www.gnu.org/licenses/gpl.html">LICENCIA PÚBLICA GENERAL GNU, Versión 3, 29 de junio de 2007</a> según lo publicado por la Free Software Foundation, ya sea la versión 3 de la Licencia o (a su elección) cualquier versión posterior.
-                Obtenga el código fuente a través de <a href="https://github.com/osm-ToniE">GitHub</a>.
+                <?= $tf->trans('footer_license') ?>
             </p>
             <p>
-                PTNA utiliza la <a href="https://wiki.openstreetmap.org/wiki/Overpass_API" title="Overpass-API">Overpass-API</a> para descargar datos de OSM.
+                <?= $tf->trans('footer_overpass') ?>
             </p>
-            <p>
-                Esta página ha sido traducida al español con la ayuda de Google translate.
-                Los comentarios para mejorar la traducción son bienvenidos.
-            </p>
+            <?php $note = $tf->trans('footer_translation_note'); if ( $note !== 'footer_translation_note' ) { echo "<p>$note</p>"; } ?>
         </footer>
