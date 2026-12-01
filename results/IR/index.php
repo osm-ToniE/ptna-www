@@ -2,7 +2,7 @@
 <!DOCTYPE html>
 <html lang="fa">
 
-<?php $title="Results"; $inc_lang='../../fa/'; include $inc_lang.'html-head.inc'; ?>
+<?php $inc_lang='../../fa/'; require_once($_SERVER["DOCUMENT_ROOT"] . "/translator.inc"); $t = ptna_translator($inc_lang); $title = $t->trans("results"); include $inc_lang.'html-head.inc'; ?>
 
 <?php include('../../script/entries.php'); ?>
 
@@ -23,8 +23,8 @@
                 </thead>
                 <tbody>
 
-                <?php CreateNewFullEntry( "IR-07-Shiraz", "fa", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "IR-23-Tehran", "fa", "Configuration" ); ?>
+                <?php CreateNewFullEntry( "IR-07-Shiraz", "fa", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "IR-23-Tehran", "fa", $t->trans("configuration") ); ?>
 
                 </tbody>
             </table>

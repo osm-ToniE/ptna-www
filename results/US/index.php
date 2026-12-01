@@ -2,7 +2,7 @@
 <!DOCTYPE html>
 <html lang="en">
 
-<?php $title="Results"; $inc_lang='../../en/'; include $inc_lang.'html-head.inc'; ?>
+<?php $inc_lang='../../en/'; require_once($_SERVER["DOCUMENT_ROOT"] . "/translator.inc"); $t = ptna_translator($inc_lang); $title = $t->trans("results"); include $inc_lang.'html-head.inc'; ?>
 
 <?php include('../../script/entries.php'); ?>
 
@@ -23,45 +23,45 @@
                 </thead>
                 <tbody>
 
-                <?php CreateNewFullEntry( "US-Amtrak", "en", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "US-Flixbus", "en", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "US-AK-Anchorage-PTD", "en", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "US-CA-LACMTA", "en", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "US-CA-OCTA", "en", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "US-CA-SantaCruz", "en", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "US-DC-WMATA", "en", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "US-IL-Metra", "en", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "US-IL-Pace", "en", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "US-IN-ECT", "en", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "US-MA-BAT", "en", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "US-MA-BRTA", "en", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "US-MA-CATA", "en", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "US-MA-CCRTA", "en", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "US-MA-FRTA", "en", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "US-MA-GATRA", "en", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "US-MA-LRTA", "en", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "US-MA-MART", "en", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "US-MA-MBTA", "en", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "US-MA-MeVa", "en", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "US-MA-MWRTA", "en", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "US-MA-NRTA", "en", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "US-MA-PVTA", "en", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "US-MA-SRTA", "en", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "US-MA-VTA", "en", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "US-MA-WRTA", "en", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "US-MI-DDOT", "en", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "US-MD-Baltimore", "en", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "US-MI-SMART", "en", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "US-NV-RTC", "en", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "US-NY-MTA", "en", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "US-OK-MTTA", "en", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "US-PA-SEPTA", "en", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "US-RI-RIPTA", "en", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "US-TN-KAT", "en", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "US-UT-All", "en", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "US-VA-BT", "en", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "US-WA-KCM", "en", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "US-WI-MCTS", "en", "Configuration" ); ?>
+                <?php CreateNewFullEntry( "US-Amtrak", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "US-Flixbus", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "US-AK-Anchorage-PTD", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "US-CA-LACMTA", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "US-CA-OCTA", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "US-CA-SantaCruz", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "US-DC-WMATA", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "US-IL-Metra", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "US-IL-Pace", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "US-IN-ECT", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "US-MA-BAT", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "US-MA-BRTA", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "US-MA-CATA", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "US-MA-CCRTA", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "US-MA-FRTA", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "US-MA-GATRA", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "US-MA-LRTA", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "US-MA-MART", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "US-MA-MBTA", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "US-MA-MeVa", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "US-MA-MWRTA", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "US-MA-NRTA", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "US-MA-PVTA", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "US-MA-SRTA", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "US-MA-VTA", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "US-MA-WRTA", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "US-MI-DDOT", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "US-MD-Baltimore", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "US-MI-SMART", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "US-NV-RTC", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "US-NY-MTA", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "US-OK-MTTA", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "US-PA-SEPTA", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "US-RI-RIPTA", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "US-TN-KAT", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "US-UT-All", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "US-VA-BT", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "US-WA-KCM", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "US-WI-MCTS", "en", $t->trans("configuration") ); ?>
 
                 </tbody>
             </table>

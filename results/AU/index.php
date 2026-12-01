@@ -2,7 +2,7 @@
 <!DOCTYPE html>
 <html lang="en">
 
-<?php $title="Results"; $inc_lang='../../en/'; include $inc_lang.'html-head.inc'; ?>
+<?php $inc_lang='../../en/'; require_once($_SERVER["DOCUMENT_ROOT"] . "/translator.inc"); $t = ptna_translator($inc_lang); $title = $t->trans("results"); include $inc_lang.'html-head.inc'; ?>
 
 <?php include('../../script/entries.php'); ?>
 
@@ -23,11 +23,11 @@
                 </thead>
                 <tbody>
 
-                <?php CreateNewFullEntry( "AU-NSW-All", "en", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "AU-QLD-All", "en", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "AU-SA-Adelaide-Metro", "en", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "AU-TAS-All", "en", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "AU-VIC-All", "en", "Configuration" ); ?>
+                <?php CreateNewFullEntry( "AU-NSW-All", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "AU-QLD-All", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "AU-SA-Adelaide-Metro", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "AU-TAS-All", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "AU-VIC-All", "en", $t->trans("configuration") ); ?>
 
                 </tbody>
             </table>

@@ -2,7 +2,7 @@
 <!DOCTYPE html>
 <html lang="es">
 
-<?php $title="Resultados"; $inc_lang='../../es/'; include $inc_lang.'html-head.inc'; ?>
+<?php $inc_lang='../../es/'; require_once($_SERVER["DOCUMENT_ROOT"] . "/translator.inc"); $t = ptna_translator($inc_lang); $title = $t->trans("results"); include $inc_lang.'html-head.inc'; ?>
 
 <?php include('../../script/entries.php'); ?>
 
@@ -23,15 +23,15 @@
                 </thead>
                 <tbody>
 
-                    <?php CreateNewFullEntry( "ES-AR-Z-AUZ", "es", "Configuración" ); ?>
+                    <?php CreateNewFullEntry( "ES-AR-Z-AUZ", "es", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "ES-AR-Z-Cercanias", "es", "Configuración" ); ?>
+                    <?php CreateNewFullEntry( "ES-AR-Z-Cercanias", "es", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "ES-AR-Z-CTAZ", "es", "Configuración" ); ?>
+                    <?php CreateNewFullEntry( "ES-AR-Z-CTAZ", "es", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "ES-AR-Z-Tranvia", "es", "Configuración" ); ?>
+                    <?php CreateNewFullEntry( "ES-AR-Z-Tranvia", "es", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "ES-CN-TILP", "es", "Configuración" ); ?>
+                    <?php CreateNewFullEntry( "ES-CN-TILP", "es", $t->trans("configuration") ); ?>
 
                 </tbody>
             </table>
@@ -47,31 +47,31 @@
                 <tbody>
                     <!-- see also: https://community.openstreetmap.org/t/ptna-i-arees-de-transport-network-guid/107647 -->
 
-                    <?php CreateNewFullEntry( "ES-CT-AB", "ca", "Configuració en progrés" ); ?> <!-- Airport Barcelona -->
+                    <?php CreateNewFullEntry( "ES-CT-AB", "ca", $t->trans("configuration_in_progress", [], null, "ca") ); ?> <!-- Airport Barcelona -->
 
-                    <?php CreateNewFullEntry( "ES-CT-AG", "ca", "Configuració en progrés" ); ?> <!-- Airport Girona -->
+                    <?php CreateNewFullEntry( "ES-CT-AG", "ca", $t->trans("configuration_in_progress", [], null, "ca") ); ?> <!-- Airport Girona -->
 
-                    <?php CreateNewFullEntry( "ES-CT-AR", "ca", "Configuració en progrés" ); ?> <!-- Airport Reus -->
+                    <?php CreateNewFullEntry( "ES-CT-AR", "ca", $t->trans("configuration_in_progress", [], null, "ca") ); ?> <!-- Airport Reus -->
 
-                    <?php CreateNewFullEntry( "ES-CT-ATMB", "ca", "Configuració" ); ?> <!-- Barcelona -->
+                    <?php CreateNewFullEntry( "ES-CT-ATMB", "ca", $t->trans("configuration", [], null, "ca") ); ?> <!-- Barcelona -->
 
-                    <?php CreateNewFullEntry( "ES-CT-ATMG", "ca", "Configuració" ); ?> <!-- Girona -->
+                    <?php CreateNewFullEntry( "ES-CT-ATMG", "ca", $t->trans("configuration", [], null, "ca") ); ?> <!-- Girona -->
 
-                    <?php CreateNewFullEntry( "ES-CT-ATML", "ca", "Configuració" ); ?> <!-- Lleida -->
+                    <?php CreateNewFullEntry( "ES-CT-ATML", "ca", $t->trans("configuration", [], null, "ca") ); ?> <!-- Lleida -->
 
-                    <?php CreateNewFullEntry( "ES-CT-ATMT", "ca", "Configuració" ); ?> <!-- Camp de Tarragona -->
+                    <?php CreateNewFullEntry( "ES-CT-ATMT", "ca", $t->trans("configuration", [], null, "ca") ); ?> <!-- Camp de Tarragona -->
 
-                    <?php CreateNewFullEntry( "ES-CT-TB", "ca", "Configuració en progrés" ); ?> <!-- Tourism Barcelona -->
+                    <?php CreateNewFullEntry( "ES-CT-TB", "ca", $t->trans("configuration_in_progress", [], null, "ca") ); ?> <!-- Tourism Barcelona -->
 
-                    <?php CreateNewFullEntry( "ES-CT-TG", "ca", "Configuració en progrés" ); ?> <!-- Tourism Girona -->
+                    <?php CreateNewFullEntry( "ES-CT-TG", "ca", $t->trans("configuration_in_progress", [], null, "ca") ); ?> <!-- Tourism Girona -->
 
-                    <?php CreateNewFullEntry( "ES-CT-TT", "ca", "Configuració en progrés" ); ?> <!-- Tourism Tarragona -->
+                    <?php CreateNewFullEntry( "ES-CT-TT", "ca", $t->trans("configuration_in_progress", [], null, "ca") ); ?> <!-- Tourism Tarragona -->
 
-                    <?php CreateNewFullEntry( "ES-CT-VE", "ca", "Configuració en progrés" ); ?> <!-- Terres de l’Ebre -->
+                    <?php CreateNewFullEntry( "ES-CT-VE", "ca", $t->trans("configuration_in_progress", [], null, "ca") ); ?> <!-- Terres de l’Ebre -->
 
-                    <?php CreateNewFullEntry( "ES-CT-VG", "ca", "Configuració en progrés" ); ?> <!-- Girona -->
+                    <?php CreateNewFullEntry( "ES-CT-VG", "ca", $t->trans("configuration_in_progress", [], null, "ca") ); ?> <!-- Girona -->
 
-                    <?php CreateNewFullEntry( "ES-CT-VP", "ca", "Configuració en progrés" ); ?> <!-- Alt Pirineu i Aran -->
+                    <?php CreateNewFullEntry( "ES-CT-VP", "ca", $t->trans("configuration_in_progress", [], null, "ca") ); ?> <!-- Alt Pirineu i Aran -->
 
                 </tbody>
             </table>

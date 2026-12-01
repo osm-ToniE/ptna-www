@@ -2,7 +2,7 @@
 <!DOCTYPE html>
 <html lang="de">
 
-<?php $title="Auswertungen"; $inc_lang='../../de/'; include $inc_lang.'html-head.inc'; ?>
+<?php $inc_lang='../../de/'; require_once($_SERVER["DOCUMENT_ROOT"] . "/translator.inc"); $t = ptna_translator($inc_lang); $title = $t->trans("results"); include $inc_lang.'html-head.inc'; ?>
 
 <?php include('../../script/entries.php'); ?>
 
@@ -24,7 +24,7 @@
                 </thead>
                 <tbody>
 
-                    <?php CreateNewFullEntry( "AT-Eisenbahn", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "AT-Eisenbahn", "de", $t->trans("configuration") ); ?>
 
                 </tbody>
             </table>
@@ -37,19 +37,19 @@
                 </thead>
                 <tbody>
 
-                <?php CreateNewFullEntry( "AT-OOeVV", "de", "Konfiguration" ); ?>
+                <?php CreateNewFullEntry( "AT-OOeVV", "de", $t->trans("configuration") ); ?>
 
-                <?php CreateNewFullEntry( "AT-SVV", "de", "Konfiguration" ); ?>
+                <?php CreateNewFullEntry( "AT-SVV", "de", $t->trans("configuration") ); ?>
 
-                <?php CreateNewFullEntry( "AT-VKG", "de", "Konfiguration" ); ?>
+                <?php CreateNewFullEntry( "AT-VKG", "de", $t->trans("configuration") ); ?>
 
-                <?php CreateNewFullEntry( "AT-VOR", "de", "Konfiguration" ); ?>
+                <?php CreateNewFullEntry( "AT-VOR", "de", $t->trans("configuration") ); ?>
 
-                <?php CreateNewFullEntry( "AT-VVSt", "de", "Konfiguration" ); ?>
+                <?php CreateNewFullEntry( "AT-VVSt", "de", $t->trans("configuration") ); ?>
 
-                <?php CreateNewFullEntry( "AT-VVT", "de", "Konfiguration" ); ?>
+                <?php CreateNewFullEntry( "AT-VVT", "de", $t->trans("configuration") ); ?>
 
-                <?php CreateNewFullEntry( "AT-VVV", "de", "Konfiguration" ); ?>
+                <?php CreateNewFullEntry( "AT-VVV", "de", $t->trans("configuration") ); ?>
 
             </tbody>
         </table>

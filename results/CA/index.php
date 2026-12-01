@@ -2,7 +2,7 @@
 <!DOCTYPE html>
 <html lang="en">
 
-<?php $title="Results"; $inc_lang='../../en/'; include $inc_lang.'html-head.inc'; ?>
+<?php $inc_lang='../../en/'; require_once($_SERVER["DOCUMENT_ROOT"] . "/translator.inc"); $t = ptna_translator($inc_lang); $title = $t->trans("results"); include $inc_lang.'html-head.inc'; ?>
 
 <?php include('../../script/entries.php'); ?>
 
@@ -23,21 +23,21 @@
                 </thead>
                 <tbody>
 
-                <?php CreateNewFullEntry( "CA-AB-CT", "en", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "CA-AB-ETS", "en", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "CA-MB-WT", "en", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "CA-NB-CT", "en", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "CA-ON-BT", "en", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "CA-ON-GOT", "en", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "CA-ON-GRT", "en", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "CA-ON-HSR", "en", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "CA-ON-LTC", "en", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "CA-ON-MiWay", "en", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "CA-ON-TTC", "en", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "CA-ON-YRT", "en", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "CA-QC-EXO", "fr", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "CA-QC-RTC", "fr", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "CA-QC-STLevis", "fr", "Configuration" ); ?>
+                <?php CreateNewFullEntry( "CA-AB-CT", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "CA-AB-ETS", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "CA-MB-WT", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "CA-NB-CT", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "CA-ON-BT", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "CA-ON-GOT", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "CA-ON-GRT", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "CA-ON-HSR", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "CA-ON-LTC", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "CA-ON-MiWay", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "CA-ON-TTC", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "CA-ON-YRT", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "CA-QC-EXO", "fr", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "CA-QC-RTC", "fr", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "CA-QC-STLevis", "fr", $t->trans("configuration") ); ?>
 
                 </tbody>
             </table>

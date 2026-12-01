@@ -2,7 +2,7 @@
 <!DOCTYPE html>
 <html lang="fr">
 
-<?php $title="Résultats"; $inc_lang='../../fr/'; include $inc_lang.'html-head.inc'; ?>
+<?php $inc_lang='../../fr/'; require_once($_SERVER["DOCUMENT_ROOT"] . "/translator.inc"); $t = ptna_translator($inc_lang); $title = $t->trans("results"); include $inc_lang.'html-head.inc'; ?>
 
 <?php include('../../script/entries.php'); ?>
 
@@ -23,7 +23,7 @@
                 </thead>
                 <tbody>
 
-                    <?php CreateNewFullEntry("MR-NKC-Nouakchott", "fr", "Configuration" ); ?>
+                    <?php CreateNewFullEntry("MR-NKC-Nouakchott", "fr", $t->trans("configuration") ); ?>
 
                 </tbody>
             </table>

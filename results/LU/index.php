@@ -2,7 +2,7 @@
 <!DOCTYPE html>
 <html lang="en">
 
-<?php $title="Results"; $inc_lang='../../en/'; include $inc_lang.'html-head.inc'; ?>
+<?php $inc_lang='../../en/'; require_once($_SERVER["DOCUMENT_ROOT"] . "/translator.inc"); $t = ptna_translator($inc_lang); $title = $t->trans("results"); include $inc_lang.'html-head.inc'; ?>
 
 <?php include('../../script/entries.php'); ?>
 
@@ -23,15 +23,15 @@
                 </thead>
                 <tbody>
 
-                    <?php CreateNewFullEntry( "LU-AVL", "en", "Configuration" ); ?>
+                    <?php CreateNewFullEntry( "LU-AVL", "en", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "LU-CFL", "en", "Configuration" ); ?>
+                    <?php CreateNewFullEntry( "LU-CFL", "en", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "LU-Luxtram", "en", "Configuration" ); ?>
+                    <?php CreateNewFullEntry( "LU-Luxtram", "en", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "LU-RGTR", "en", "Configuration" ); ?>
+                    <?php CreateNewFullEntry( "LU-RGTR", "en", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "LU-TICE", "en", "Configuration" ); ?>
+                    <?php CreateNewFullEntry( "LU-TICE", "en", $t->trans("configuration") ); ?>
 
                 </tbody>
             </table>

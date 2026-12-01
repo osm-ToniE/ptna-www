@@ -2,7 +2,7 @@
 <!DOCTYPE html>
 <html lang="ro">
 
-<?php $title="Results"; $inc_lang='../../ro/'; include $inc_lang.'html-head.inc'; ?>
+<?php $inc_lang='../../ro/'; require_once($_SERVER["DOCUMENT_ROOT"] . "/translator.inc"); $t = ptna_translator($inc_lang); $title = $t->trans("results"); include $inc_lang.'html-head.inc'; ?>
 
 <?php include('../../script/entries.php'); ?>
 
@@ -23,7 +23,7 @@
                 </thead>
                 <tbody>
 
-                <?php CreateNewFullEntry( "RO-SB-Tursib", "ro", "Configurație" ); ?>
+                <?php CreateNewFullEntry( "RO-SB-Tursib", "ro", $t->trans("configuration") ); ?>
 
 
                 </tbody>
