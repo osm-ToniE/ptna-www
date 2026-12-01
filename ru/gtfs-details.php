@@ -25,7 +25,7 @@
 
 <?php $duration = 0; ?>
 
-            <h2 id="details"><img src="/img/Russia16.png"  class="flagimg" alt="Флаг России" /> GTFS Details<?php if ( $feed ) { echo ' for "' . htmlspecialchars($feed_and_release) . '"'; } ?></h2>
+            <h2 id="details"><img src="/img/RU.svg"  class="flagimg" alt="Флаг России" height="16" /> GTFS Details<?php if ( $feed ) { echo ' for "' . htmlspecialchars($feed_and_release) . '"'; } ?></h2>
                 <div class="indent">
 
                     <h3 id="feeds">Available GTFS sources</h3>

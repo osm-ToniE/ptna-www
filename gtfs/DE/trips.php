@@ -44,7 +44,7 @@
                 }
             ?>
 
-            <h2 id="DE"><a href="index.php"><img src="/img/Germany32.png"  class="flagimg" alt="deutsche Flagge" /></a> GTFS Analysen für <?php if ( $feed && $route_id != '' && $route_short_name != '' ) { echo '<a href="routes.php?feed=' . urlencode($feed) . '&release_date=' . urlencode($release_date) . '">' . htmlspecialchars($feed_and_release) . '</a> Linie "' . htmlspecialchars($route_short_name) . '"'; } else { echo "Deutschland"; } ?></h2>
+            <h2 id="DE"><a href="index.php"><img src="/img/DE.svg"  class="flagimg" alt="deutsche Flagge" height="32" /></a> GTFS Analysen für <?php if ( $feed && $route_id != '' && $route_short_name != '' ) { echo '<a href="routes.php?feed=' . urlencode($feed) . '&release_date=' . urlencode($release_date) . '">' . htmlspecialchars($feed_and_release) . '</a> Linie "' . htmlspecialchars($route_short_name) . '"'; } else { echo "Deutschland"; } ?></h2>
             <div class="indent">
 
                 <h3 id="feeds">Verfügbare GTFS-Quellen</h3>

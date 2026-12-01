@@ -20,7 +20,7 @@
       $duration = 0;
 ?>
 
-            <h2 id="details"><img src="/img/Russia16.png"  class="flagimg" alt="Флаг России" /> GTFS Analysis Details<?php if ( $feed ) { echo ' for "' . htmlspecialchars($feed) . '"'; } ?></h2>
+            <h2 id="details"><img src="/img/RU.svg"  class="flagimg" alt="Флаг России" height="16" /> GTFS Analysis Details<?php if ( $feed ) { echo ' for "' . htmlspecialchars($feed) . '"'; } ?></h2>
                 <div class="indent">
                     <p>
                     </p>

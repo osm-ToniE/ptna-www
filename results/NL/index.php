@@ -13,7 +13,7 @@
 
         <main id="main" class="results">
 
-            <h2 id="NL"><img src="/img/Netherlands32.png"  class="flagimg" alt="Vlag van Nederland" /> Resultaten voor Nederland</h2>
+            <h2 id="NL"><img src="/img/NL.svg"  class="flagimg" alt="Vlag van Nederland" height="32" /> Resultaten voor Nederland</h2>
 
 <?php include $inc_lang.'results-head.inc' ?>
 

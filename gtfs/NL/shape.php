@@ -32,7 +32,7 @@
             <div id="gtfsmap"></div>
             <div class="gtfs-intro">
 
-            <h2 id="NL"><a href="index.php"><img src="/img/Netherlands32.png"  class="flagimg" alt="Vlag van Nederland" /></a> GTFS analyse voor
+            <h2 id="NL"><a href="index.php"><img src="/img/NL.svg"  class="flagimg" alt="Vlag van Nederland" height="32" /></a> GTFS analyse voor
                     <?php if ( $feed && $shape_id ) {
                               echo '<a href="routes.php?feed=' . urlencode($feed) . '&release_date=' . urlencode($release_date) . '"><span id="feed">' . htmlspecialchars($feed_and_release) . '</span></a>, Shape-Id = "<span id="shape_id">' . htmlspecialchars($shape_id) . '</span>' . "\n";
                           } else {

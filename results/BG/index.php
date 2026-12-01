@@ -13,7 +13,7 @@
 
         <main id="main" class="results">
 
-            <h2 id="BG"><img src="/img/Bulgaria32.png" class="flagimg" alt="българско знаме" /> Results for България / Bulgaria</h2>
+            <h2 id="BG"><img src="/img/BG.svg" class="flagimg" alt="българско знаме" height="32" /> Results for България / Bulgaria</h2>
 
 <?php include $inc_lang.'results-head.inc' ?>
 

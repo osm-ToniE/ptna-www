@@ -44,7 +44,7 @@
                 }
            ?>
 
-            <h2 id="RU"><a href="index.php"><img src="/img/Russia32.png"  class="flagimg" alt="Флаг России" /></a> Анализ GTFS для <?php if ( $feed && $route_id != '' && $route_short_name != '' ) { echo '<a href="routes.php?feed=' . urlencode($feed) . '&release_date=' . urlencode($release_date) . '">' . htmlspecialchars($feed_and_release) . '</a> Route "' . htmlspecialchars($route_short_name) . '"'; } else { echo "России"; } ?></h2>
+            <h2 id="RU"><a href="index.php"><img src="/img/RU.svg"  class="flagimg" alt="Флаг России" height="32" /></a> Анализ GTFS для <?php if ( $feed && $route_id != '' && $route_short_name != '' ) { echo '<a href="routes.php?feed=' . urlencode($feed) . '&release_date=' . urlencode($release_date) . '">' . htmlspecialchars($feed_and_release) . '</a> Route "' . htmlspecialchars($route_short_name) . '"'; } else { echo "России"; } ?></h2>
             <div class="indent">
 
                 <h3 id="feeds">Available GTFS sources</h3>

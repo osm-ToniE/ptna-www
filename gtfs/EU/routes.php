@@ -31,7 +31,7 @@
 
         <main id="main" class="results">
 
-            <h2 id="EU"><a href="index.php"><img src="/img/Europe32.png"  class="flagimg" alt="Europe" /></a> GTFS Analysis for <?php if ( $feed ) { echo '<span id="feed">' . htmlspecialchars($feed_and_release) . '</span>'; } else { echo '<span id="feed">Europe</span>'; } ?></h2>
+            <h2 id="EU"><a href="index.php"><img src="/img/EU.svg"  class="flagimg" alt="Europe" height="32" /></a> GTFS Analysis for <?php if ( $feed ) { echo '<span id="feed">' . htmlspecialchars($feed_and_release) . '</span>'; } else { echo '<span id="feed">Europe</span>'; } ?></h2>
             <div class="indent">
 
                 <h3 id="feeds">Available GTFS sources</h3>
