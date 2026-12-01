@@ -2,7 +2,7 @@
 <!DOCTYPE html>
 <html lang="en">
 
-<?php $title="Results"; $inc_lang='../../en/'; include $inc_lang.'html-head.inc'; ?>
+<?php $inc_lang='../../en/'; require_once($_SERVER["DOCUMENT_ROOT"] . "/translator.inc"); $t = ptna_translator($inc_lang); $title = $t->trans("results"); include $inc_lang.'html-head.inc'; ?>
 
 <?php include('../../script/entries.php'); ?>
 
@@ -24,7 +24,7 @@
                 </thead>
                 <tbody>
 
-                    <?php CreateNewFullEntry( "IL-Train", "en", "Configuration" ); ?>
+                    <?php CreateNewFullEntry( "IL-Train", "en", $t->trans("configuration") ); ?>
 
                 </tbody>
             </table>
@@ -37,21 +37,21 @@
 <?php include $inc_lang.'results-trth.inc' ?>
                 </thead>
                 <tbody>
-                    <?php CreateNewFullEntry( "IL-D-Ashkelon",    "en", "Configuration" ); ?>
-                    <?php CreateNewFullEntry( "IL-D-Beersheba",   "en", "Configuration" ); ?>
-                    <?php CreateNewFullEntry( "IL-HA-Haifa",      "en", "Configuration" ); ?>
-                    <?php CreateNewFullEntry( "IL-HA-Hadera",     "en", "Configuration" ); ?>
-                    <?php CreateNewFullEntry( "IL-JM-Jerusalem",  "en", "Configuration" ); ?>
-                    <?php CreateNewFullEntry( "IL-M-HaSharon",    "en", "Configuration" ); ?>
-                    <?php CreateNewFullEntry( "IL-M-Petah_Tikva", "en", "Configuration" ); ?>
-                    <?php CreateNewFullEntry( "IL-M-Ramla",       "en", "Configuration" ); ?>
-                    <?php CreateNewFullEntry( "IL-M-Rehovot",     "en", "Configuration" ); ?>
-                    <?php CreateNewFullEntry( "IL-TA-Tel-Aviv",   "en", "Configuration" ); ?>
-                    <?php CreateNewFullEntry( "IL-Z-Acre",        "en", "Configuration" ); ?>
-                    <?php CreateNewFullEntry( "IL-Z-Golan",       "en", "Configuration" ); ?>
-                    <?php CreateNewFullEntry( "IL-Z-Jezreel",     "en", "Configuration" ); ?>
-                    <?php CreateNewFullEntry( "IL-Z-Kinneret",    "en", "Configuration" ); ?>
-                    <?php CreateNewFullEntry( "IL-Z-Safed",       "en", "Configuration" ); ?>
+                    <?php CreateNewFullEntry( "IL-D-Ashkelon",    "en", $t->trans("configuration") ); ?>
+                    <?php CreateNewFullEntry( "IL-D-Beersheba",   "en", $t->trans("configuration") ); ?>
+                    <?php CreateNewFullEntry( "IL-HA-Haifa",      "en", $t->trans("configuration") ); ?>
+                    <?php CreateNewFullEntry( "IL-HA-Hadera",     "en", $t->trans("configuration") ); ?>
+                    <?php CreateNewFullEntry( "IL-JM-Jerusalem",  "en", $t->trans("configuration") ); ?>
+                    <?php CreateNewFullEntry( "IL-M-HaSharon",    "en", $t->trans("configuration") ); ?>
+                    <?php CreateNewFullEntry( "IL-M-Petah_Tikva", "en", $t->trans("configuration") ); ?>
+                    <?php CreateNewFullEntry( "IL-M-Ramla",       "en", $t->trans("configuration") ); ?>
+                    <?php CreateNewFullEntry( "IL-M-Rehovot",     "en", $t->trans("configuration") ); ?>
+                    <?php CreateNewFullEntry( "IL-TA-Tel-Aviv",   "en", $t->trans("configuration") ); ?>
+                    <?php CreateNewFullEntry( "IL-Z-Acre",        "en", $t->trans("configuration") ); ?>
+                    <?php CreateNewFullEntry( "IL-Z-Golan",       "en", $t->trans("configuration") ); ?>
+                    <?php CreateNewFullEntry( "IL-Z-Jezreel",     "en", $t->trans("configuration") ); ?>
+                    <?php CreateNewFullEntry( "IL-Z-Kinneret",    "en", $t->trans("configuration") ); ?>
+                    <?php CreateNewFullEntry( "IL-Z-Safed",       "en", $t->trans("configuration") ); ?>
                 </tbody>
             </table>
 

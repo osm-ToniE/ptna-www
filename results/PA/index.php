@@ -2,7 +2,7 @@
 <!DOCTYPE html>
 <html lang="es">
 
-<?php $title="Resultados"; $inc_lang='../../es/'; include $inc_lang.'html-head.inc'; ?>
+<?php $inc_lang='../../es/'; require_once($_SERVER["DOCUMENT_ROOT"] . "/translator.inc"); $t = ptna_translator($inc_lang); $title = $t->trans("results"); include $inc_lang.'html-head.inc'; ?>
 
 <?php include('../../script/entries.php'); ?>
 
@@ -23,10 +23,10 @@
                 </thead>
                 <tbody>
 
-                <?php CreateNewFullEntry( "PA-2-Cocle", "es", "Configuración" ); ?>
-                <?php CreateNewFullEntry( "PA-4-Chiriqui", "es", "Configuración" ); ?>
-                <?php CreateNewFullEntry( "PA-8-Panama", "es", "Configuración" ); ?>
-                <?php CreateNewFullEntry( "PA-9-Veraguas", "es", "Configuración" ); ?>
+                <?php CreateNewFullEntry( "PA-2-Cocle", "es", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "PA-4-Chiriqui", "es", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "PA-8-Panama", "es", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "PA-9-Veraguas", "es", $t->trans("configuration") ); ?>
 
                 </tbody>
             </table>

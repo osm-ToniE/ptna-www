@@ -2,7 +2,7 @@
 <!DOCTYPE html>
 <html lang="de">
 
-<?php $title="Auswertungen"; $inc_lang='../../de/'; include $inc_lang.'html-head.inc'; ?>
+<?php $inc_lang='../../de/'; require_once($_SERVER["DOCUMENT_ROOT"] . "/translator.inc"); $t = ptna_translator($inc_lang); $title = $t->trans("results"); include $inc_lang.'html-head.inc'; ?>
 
 <?php include('../../script/entries.php'); ?>
 
@@ -24,7 +24,7 @@
                 </thead>
                 <tbody>
 
-                    <?php CreateNewFullEntry( "DE-Bahnverkehr", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-Bahnverkehr", "de", $t->trans("configuration") ); ?>
 
                 </tbody>
             </table>
@@ -38,183 +38,183 @@
                 </thead>
                 <tbody>
 
-                    <?php CreateNewFullEntry( "DE-BE-VBB", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-BE-VBB", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-BW-DING", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-BW-DING", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-BW-DING-SWU", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-BW-DING-SWU", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-BW-HNV", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-BW-HNV", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-BW-KV.SHA", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-BW-KV.SHA", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-BW-KVV", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-BW-KVV", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-BW-RVF", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-BW-RVF", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-BW-RVL", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-BW-RVL", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-BW-TGO", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-BW-TGO", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-BW-VGC", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-BW-VGC", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-BW-VHB", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-BW-VHB", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-BW-VPE", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-BW-VPE", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-BW-VRN", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-BW-VRN", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-BW-VVS", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-BW-VVS", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-BW-WTV", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-BW-WTV", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-BW-bodo", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-BW-bodo", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-BW-move", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-BW-move", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-BW-naldo", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-BW-naldo", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-BY-AVV", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-BY-AVV", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-BY-CBB", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-BY-CBB", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-BY-DGF", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-BY-DGF", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-BY-LAVV", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-BY-LAVV", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-BY-LVG", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-BY-LVG", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-BY-MVV", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-BY-MVV", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-BY-NVM", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-BY-NVM", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-BY-OVG", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-BY-OVG", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-BY-RBA", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-BY-RBA", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-BY-RBO", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-BY-RBO", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-BY-RVO", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-BY-RVO", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-BY-RVV", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-BY-RVV", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-BY-TON", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-BY-TON", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-BY-VAB", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-BY-VAB", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-BY-VBP", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-BY-VBP", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-BY-VDW", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-BY-VDW", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-BY-VGAOE", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-BY-VGAOE", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-BY-VGI", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-BY-VGI", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-BY-VGN", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-BY-VGN", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-BY-VGRI", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-BY-VGRI", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-BY-VLC", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-BY-VLC", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-BY-VLK", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-BY-VLK", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-BY-VLMUE", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-BY-VLMUE", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-BY-VSL", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-BY-VSL", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-BY-VVM", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-BY-VVM", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-BY-mona", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-BY-mona", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-HB-VBN", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-HB-VBN", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-HE-NVV", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-HE-NVV", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-HE-RMV", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-HE-RMV", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-HH-HVV", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-HH-HVV", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-MV-KGVP", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-MV-KGVP", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-MV-MVVG", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-MV-MVVG", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-MV-NAHBUS", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-MV-NAHBUS", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-MV-VLP", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-MV-VLP", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-MV-VVR", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-MV-VVR", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-MV-VVW", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-MV-VVW", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-NI-BVE", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-NI-BVE", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-NI-CeBus", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-NI-CeBus", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-NI-GVH", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-NI-GVH", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-NI-NHP", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-NI-NHP", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-NI-VEJ", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-NI-VEJ", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-NI-VGC", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-NI-VGC", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-NI-VGE", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-NI-VGE", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-NI-VH",  "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-NI-VH",  "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-NI-VLN", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-NI-VLN", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-NI-VLS", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-NI-VLS", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-NI-VNN", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-NI-VNN", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-NI-VOS", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-NI-VOS", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-NI-VRB", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-NI-VRB", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-NW-AVV", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-NW-AVV", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-NW-VRR", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-NW-VRR", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-NW-VRS", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-NW-VRS", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-NW-WT", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-NW-WT", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-RP-RNN", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-RP-RNN", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-RP-VRM", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-RP-VRM", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-RP-VRT", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-RP-VRT", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-SH-NAH.SH", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-SH-NAH.SH", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-SL-saarVV", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-SL-saarVV", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-SN-MDV", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-SN-MDV", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-SN-VMS", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-SN-VMS", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-SN-VVO", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-SN-VVO", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-SN-VVV", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-SN-VVV", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-SN-ZVON", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-SN-ZVON", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-SN-ZVVO", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-SN-ZVVO", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-ST-PVGS", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-ST-PVGS", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-ST-VTO", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-ST-VTO", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-ST-marego", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-ST-marego", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-ST-stendalbus", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-ST-stendalbus", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-TH-VGLG", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-TH-VGLG", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-TH-VMT", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-TH-VMT", "de", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "DE-TH-WerraBus", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "DE-TH-WerraBus", "de", $t->trans("configuration") ); ?>
 
                 </tbody>
             </table>

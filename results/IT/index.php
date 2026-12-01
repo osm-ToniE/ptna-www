@@ -2,7 +2,7 @@
 <!DOCTYPE html>
 <html lang="it">
 
-<?php $title="Risultati"; $inc_lang='../../it/'; include $inc_lang.'html-head.inc'; ?>
+<?php $inc_lang='../../it/'; require_once($_SERVER["DOCUMENT_ROOT"] . "/translator.inc"); $t = ptna_translator($inc_lang); $title = $t->trans("results"); include $inc_lang.'html-head.inc'; ?>
 
 <?php include('../../script/entries.php'); ?>
 
@@ -23,8 +23,8 @@
                 </thead>
                 <tbody>
 
-                <?php CreateNewFullEntry( "IT-PI-Servizio-Urbano-Pisa", "it", "Configurazione" ); ?>
-                <?php CreateNewFullEntry( "IT-RM-ATAC", "it", "Configurazione" ); ?>
+                <?php CreateNewFullEntry( "IT-PI-Servizio-Urbano-Pisa", "it", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "IT-RM-ATAC", "it", $t->trans("configuration") ); ?>
 
                 </tbody>
             </table>
