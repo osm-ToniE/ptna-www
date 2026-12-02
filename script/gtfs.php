@@ -1923,7 +1923,8 @@
                             echo '                                <td class="gtfs-lat">'          . htmlspecialchars($row["stop_lat"])                                           . '</td>' . "\n";
                             echo '                                <td class="gtfs-lon">'          . htmlspecialchars($row["stop_lon"])                                           . '</td>' . "\n";
                             echo '                                <td class="gtfs-stop-id">'      . htmlspecialchars($row["stop_id"])                                            . '</td>' . "\n";
-                            echo '                                <td class="gtfs-platform-id">'  . htmlspecialchars(isset($row["platform_code"]) ? $row["platform_code"] : '') . '</td>' . "\n";
+                            echo '                                <td class="gtfs-stop-code">'    . htmlspecialchars($row["stop_code"])                                            . '</td>' . "\n";
+                            echo '                                <td class="gtfs-platform-id">'  . htmlspecialchars(isset($row["platform_code"]) ? $row["platform_code"] : '')  . '</td>' . "\n";
                             echo '                                <td class="gtfs-comment">'      . HandlePtnaComment($row)                                                      . '</td>' . "\n";
                             echo '                            </tr>' . "\n";
                         }
