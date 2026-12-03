@@ -64,7 +64,7 @@
                         <ul>
                             <li>Tilføj OSM-specifikke oplysninger som en separat tabel.
                                 <ul>
-                                    <li>Værdien af 'network' til PT-relation (f.eks. "Münchner Verkehrs- und Tarifverbund").</li>
+                                    <li>Værdien af 'network' til PT-relation (f.eks. "Münchner VerkehrsVerbund").</li>
                                     <li>Værdien af 'network:short' til PT-relation (f.eks. "MVV").</li>
                                     <li>Værdien af 'network:guid' til PT-relation (f.eks. "DE-BY-MVV").</li>
                                     <li>Værdi af 'operator' til PT-relation: kan "agency_name" fra GTFS-tabellen "agentur.txt" bruges som 'operator'?</li>

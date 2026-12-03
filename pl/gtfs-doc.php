@@ -119,7 +119,7 @@
                         <ul>
                             <li>Add OSM-specific information as a separate table.
                                 <ul>
-                                    <li>Value of 'network' for PT relations (e.g. "Münchner Verkehrs- und Tarifverbund").</li>
+                                    <li>Value of 'network' for PT relations (e.g. "Münchner VerkehrsVerbund").</li>
                                     <li>Value of 'network:short' for PT relations (e.g. "MVV").</li>
                                     <li>Value of 'network:guid' for PT relations (e.g. "DE-BY-MVV").</li>
                                     <li>Value of 'operator for PT relations: can "agency_name" from the GTFS table "agency.txt" be used as 'operator'?</li>
