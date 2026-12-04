@@ -44,7 +44,7 @@
                 }
            ?>
 
-            <h2 id="EE"><a href="index.php"><img src="/img/GreatBritain32.png"  class="flagimg" alt="Flag of Estonia" /></a> GTFS Analysis for <?php if ( $feed && $route_id != '' && $route_short_name != '' ) { echo '<a href="routes.php?feed=' . urlencode($feed) . '&release_date=' . urlencode($release_date) . '">' . htmlspecialchars($feed_and_release) . '</a> Route "' . htmlspecialchars($route_short_name) . '"'; } else { echo "Estonia"; } ?></h2>
+            <h2 id="EE"><a href="index.php"><img src="/img/GB.svg"  class="flagimg" alt="Flag of Estonia" height="32" /></a> GTFS Analysis for <?php if ( $feed && $route_id != '' && $route_short_name != '' ) { echo '<a href="routes.php?feed=' . urlencode($feed) . '&release_date=' . urlencode($release_date) . '">' . htmlspecialchars($feed_and_release) . '</a> Route "' . htmlspecialchars($route_short_name) . '"'; } else { echo "Estonia"; } ?></h2>
             <div class="indent">
 
                 <h3 id="feeds">Available GTFS sources</h3>

@@ -13,7 +13,7 @@
 
         <main id="main" class="results">
 
-            <h2 id="CO"><img src="/img/Argentina32.png"  class="flagimg" alt="bandera Argentina" /> Resultados para Argentina</h2>
+            <h2 id="CO"><img src="/img/AR.svg"  class="flagimg" alt="bandera Argentina" height="32" /> Resultados para Argentina</h2>
 
 <?php include $inc_lang.'results-head.inc' ?>
 

@@ -44,7 +44,7 @@
                 }
            ?>
 
-            <h2 id="RO"><a href="index.php"><img src="/img/Romania32.png"  class="flagimg" alt="Steagul României" /></a> Analiza GTFS pentru <?php if ( $feed && $route_id != '' && $route_short_name != '' ) { echo '<a href="routes.php?feed=' . urlencode($feed) . '&release_date=' . urlencode($release_date) . '">' . htmlspecialchars($feed_and_release) . '</a> Traseu "' . htmlspecialchars($route_short_name) . '"'; } else { echo "România"; } ?></h2>
+            <h2 id="RO"><a href="index.php"><img src="/img/RO.svg"  class="flagimg" alt="Steagul României" height="32" /></a> Analiza GTFS pentru <?php if ( $feed && $route_id != '' && $route_short_name != '' ) { echo '<a href="routes.php?feed=' . urlencode($feed) . '&release_date=' . urlencode($release_date) . '">' . htmlspecialchars($feed_and_release) . '</a> Traseu "' . htmlspecialchars($route_short_name) . '"'; } else { echo "România"; } ?></h2>
             <div class="indent">
 
                 <h3 id="feeds">Surse GTFS disponibile</h3>

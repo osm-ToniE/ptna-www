@@ -13,7 +13,7 @@
 
         <main id="main" class="results">
 
-            <h2 id="MA"><img src="/img/Morocco32.png"  class="flagimg" alt="Drapeau marocain" /> Résultats pour Maroc</h2>
+            <h2 id="MA"><img src="/img/MA.svg"  class="flagimg" alt="Drapeau marocain" height="32" /> Résultats pour Maroc</h2>
 
 <?php include $inc_lang.'results-head.inc' ?>
 

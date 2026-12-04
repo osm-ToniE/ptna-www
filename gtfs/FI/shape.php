@@ -32,7 +32,7 @@
             <div id="gtfsmap"></div>
             <div class="gtfs-intro">
 
-            <h2 id="FI"><a href="index.php"><img src="/img/Finland32.png"  class="flagimg" alt="flag of Finland" /></a> GTFS Analysis for
+            <h2 id="FI"><a href="index.php"><img src="/img/FI.svg"  class="flagimg" alt="flag of Finland" height="32" /></a> GTFS Analysis for
                     <?php if ( $feed && $shape_id ) {
                               echo '<a href="routes.php?feed=' . urlencode($feed) . '&release_date=' . urlencode($release_date) . '"><span id="feed">' . htmlspecialchars($feed_and_release) . '</span></a>, Shape-Id = "<span id="shape_id">' . htmlspecialchars($shape_id) . '</span>' . "\n";
                           } else {

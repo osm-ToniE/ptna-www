@@ -44,7 +44,7 @@
                 }
            ?>
 
-            <h2 id="NO"><a href="index.php"><img src="/img/Norway32.png"  class="flagimg" alt="norsk flagg" /></a> GTFS Analysis for <?php if ( $feed && $route_id != '' && $route_short_name != '' ) { echo '<a href="routes.php?feed=' . urlencode($feed) . '&release_date=' . urlencode($release_date) . '">' . htmlspecialchars($feed_and_release) . '</a> Route "' . htmlspecialchars($route_short_name) . '"'; } else { echo "Norge"; } ?></h2>
+            <h2 id="NO"><a href="index.php"><img src="/img/NO.svg"  class="flagimg" alt="norsk flagg" height="32" /></a> GTFS Analysis for <?php if ( $feed && $route_id != '' && $route_short_name != '' ) { echo '<a href="routes.php?feed=' . urlencode($feed) . '&release_date=' . urlencode($release_date) . '">' . htmlspecialchars($feed_and_release) . '</a> Route "' . htmlspecialchars($route_short_name) . '"'; } else { echo "Norge"; } ?></h2>
             <div class="indent">
 
                 <h3 id="feeds">Available GTFS sources</h3>

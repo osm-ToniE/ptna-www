@@ -25,7 +25,7 @@
 
         <main id="main" class="results">
 
-            <h2 id="gtfs-statistics"><img src="/img/Russia16.png"  class="flagimg" alt="Флаг России" /> GTFS Statistics</h2>
+            <h2 id="gtfs-statistics"><img src="/img/RU.svg"  class="flagimg" alt="Флаг России" height="16" /> GTFS Statistics</h2>
             <p>
                 Server Load: <code><?php StatisticsPrintServerLoad();?></code><br />
                 Disk Load:   <code><?php StatisticsPrintDiskLoad();?></code>

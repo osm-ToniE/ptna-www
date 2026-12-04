@@ -13,7 +13,7 @@
 
         <main id="main" class="results">
 
-            <h2 id="FI"><img src="/img/Finland32.png" class="flagimg" alt="flag of Finland" /> Tulokset Suomi / Finland</h2>
+            <h2 id="FI"><img src="/img/FI.svg" class="flagimg" alt="flag of Finland" height="32" /> Tulokset Suomi / Finland</h2>
 
 <?php include $inc_lang.'results-head.inc' ?>
 

@@ -13,7 +13,7 @@
 
         <main id="main" class="results">
 
-            <h2 id="GH"><img src="/img/Ghana32.png"  class="flagimg" alt="flag of Ghana" /> Results for Ghana</h2>
+            <h2 id="GH"><img src="/img/GH.svg"  class="flagimg" alt="flag of Ghana" height="32" /> Results for Ghana</h2>
 
 <?php include $inc_lang.'results-head.inc' ?>
 
