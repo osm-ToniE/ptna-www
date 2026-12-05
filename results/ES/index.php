@@ -31,6 +31,8 @@
 
                     <?php CreateNewFullEntry( "ES-AR-Z-Tranvia", "es", "Configuración" ); ?>
 
+                    <?php CreateNewFullEntry( "ES-CL-VA-AUVASA", "es", "Configuración" ); ?>
+
                     <?php CreateNewFullEntry( "ES-CN-TILP", "es", "Configuración" ); ?>
 
                 </tbody>
