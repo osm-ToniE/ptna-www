@@ -105,6 +105,7 @@
     $duration += CreateGtfsEntry( "FR-PDL-Aleop" );
     $duration += CreateGtfsEntry( "FR-PDL-Aleop_44" );
     $duration += CreateGtfsEntry( "FR-PDL-Irigo" );
+    $duration += CreateGtfsEntry( "FR-PDL-SETRAM" );
     $duration += CreateGtfsEntry( "FR-SNCF" );
 ?>
                     </tbody>

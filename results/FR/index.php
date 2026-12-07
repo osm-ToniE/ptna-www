@@ -165,6 +165,7 @@
                     <?php CreateNewFullEntry("FR-PAC-Zou", "fr", "Configuration" ); ?>
                     <?php CreateNewFullEntry("FR-PDL-Aleop_44", "fr", "Configuration" ); ?>
                     <?php CreateNewFullEntry("FR-PDL-Irigo", "fr", "Configuration" ); ?>
+                    <?php CreateNewFullEntry("FR-PDL-SETRAM", "fr", "Configuration" ); ?>
                 </tbody>
             </table>
 
