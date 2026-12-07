@@ -47,6 +47,7 @@
                                     <tr class="statistics-tableheaderrow">
                                         <th class="statistics-name">Name</th>
                                         <th class="statistics-text">Detail</th>
+                                        <th class="statistics-text">Database Field</th>
                                     </tr>
                                 </thead>
                                 <tbody>
@@ -62,6 +63,8 @@
                                     <tr class="statistics-tableheaderrow">
                                         <th class="statistics-name">Name</th>
                                         <th class="statistics-text">Detail</th>
+                                        <th class="statistics-text">Database Field</th>
+                                        <th class="statistics-text">Default Value</th>
                                     </tr>
                                 </thead>
                                 <tbody>

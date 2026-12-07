@@ -1923,7 +1923,8 @@
                             echo '                                <td class="gtfs-lat">'          . htmlspecialchars($row["stop_lat"])                                           . '</td>' . "\n";
                             echo '                                <td class="gtfs-lon">'          . htmlspecialchars($row["stop_lon"])                                           . '</td>' . "\n";
                             echo '                                <td class="gtfs-stop-id">'      . htmlspecialchars($row["stop_id"])                                            . '</td>' . "\n";
-                            echo '                                <td class="gtfs-platform-id">'  . htmlspecialchars(isset($row["platform_code"]) ? $row["platform_code"] : '') . '</td>' . "\n";
+                            echo '                                <td class="gtfs-stop-code">'    . htmlspecialchars(isset($row["stop_code"]) ? $row["stop_code"] : '')           . '</td>' . "\n";
+                            echo '                                <td class="gtfs-platform-id">'  . htmlspecialchars(isset($row["platform_code"]) ? $row["platform_code"] : '')  . '</td>' . "\n";
                             echo '                                <td class="gtfs-comment">'      . HandlePtnaComment($row)                                                      . '</td>' . "\n";
                             echo '                            </tr>' . "\n";
                         }
@@ -3041,6 +3042,7 @@
                 } else {
                     echo '                            <td class="gtfs-text">' . htmlspecialchars($ptna["network_name"]) . '</td>' . "\n";
                 }
+                echo '                            <td class="gtfs-text">"network_name_url" + "network_name"</td>' . "\n";
                 echo '                        </tr>' . "\n";
 
                 echo '                        <tr class="statistics-tablerow">' . "\n";
@@ -3050,6 +3052,7 @@
                 } else {
                     echo '                            <td class="gtfs-text"></td>' . "\n";
                 }
+                echo '                            <td class="gtfs-text">"comment"</td>' . "\n";
                 echo '                        </tr>' . "\n";
 
                 echo '                        <tr class="statistics-tablerow">' . "\n";
@@ -3069,6 +3072,7 @@
                 } else {
                     echo '                            <td class="gtfs-text">&nbsp;</td>' . "\n";
                 }
+                echo '                            <td class="gtfs-text">"feed_publisher_url" + "feed_publisher_name"</td>' . "\n";
                 echo '                        </tr>' . "\n";
 
                 echo '                        <tr class="statistics-tablerow">' . "\n";
@@ -3082,6 +3086,7 @@
                 } else {
                     echo '                            <td class="gtfs-text">&nbsp;</td>' . "\n";
                 }
+                echo '                            <td class="gtfs-text">"feed_start_date"</td>' . "\n";
                 echo '                        </tr>' . "\n";
 
                 echo '                        <tr class="statistics-tablerow">' . "\n";
@@ -3095,6 +3100,7 @@
                 } else {
                     echo '                            <td class="gtfs-text">&nbsp;</td>' . "\n";
                 }
+                echo '                            <td class="gtfs-text">"feed_end_date"</td>' . "\n";
                 echo '                        </tr>' . "\n";
 
                 echo '                        <tr class="statistics-tablerow">' . "\n";
@@ -3104,6 +3110,7 @@
                 } else {
                     echo '                            <td class="gtfs-text">&nbsp;</td>' . "\n";
                 }
+                echo '                            <td class="gtfs-text">"feed_version"</td>' . "\n";
                 echo '                        </tr>' . "\n";
 
                 echo '                        <tr class="statistics-tablerow">' . "\n";
@@ -3113,6 +3120,7 @@
                 } else {
                     echo '                            <td class="gtfs-text">&nbsp;</td>' . "\n";
                 }
+                echo '                            <td class="gtfs-text">"release_date"</td>' . "\n";
                 echo '                        </tr>' . "\n";
 
                 echo '                        <tr class="statistics-tablerow">' . "\n";
@@ -3122,6 +3130,7 @@
                 } else {
                     echo '                            <td class="gtfs-text">&nbsp;</td>' . "\n";
                 }
+                echo '                            <td class="gtfs-text">"release_url"</td>' . "\n";
                 echo '                        </tr>' . "\n";
 
                 echo '                        <tr class="statistics-tablerow">' . "\n";
@@ -3131,6 +3140,7 @@
                 } else {
                     echo '                            <td class="gtfs-text">&nbsp;</td>' . "\n";
                 }
+                echo '                            <td class="gtfs-text">"prepared"</td>' . "\n";
                 echo '                        </tr>' . "\n";
 
                 echo '                        <tr class="statistics-tablerow">' . "\n";
@@ -3154,6 +3164,7 @@
                 } else {
                     echo '                            <td class="gtfs-text">' . htmlspecialchars($ptna["original_license"]) . '</td>' . "\n";
                 }
+                echo '                            <td class="gtfs-text">"original_license_url" + "original_license"</td>' . "\n";
                 echo '                        </tr>' . "\n";
 
                 echo '                        <tr class="statistics-tablerow">' . "\n";
@@ -3163,6 +3174,7 @@
                 } else {
                     echo '                            <td class="gtfs-text">' . htmlspecialchars($ptna["license"]) . '</td>' . "\n";
                 }
+                echo '                            <td class="gtfs-text">"license_url" + "license"</td>' . "\n";
                 echo '                        </tr>' . "\n";
 
                 echo '                        <tr class="statistics-tablerow">' . "\n";
@@ -3172,6 +3184,7 @@
                 } else {
                     echo '                           <td class="gtfs-text"></td>' . "\n";
                 }
+                echo '                            <td class="gtfs-text">"has_shapes"</td>' . "\n";
                 echo '                        </tr>' . "\n";
 
                 echo '                        <tr class="statistics-tablerow">' . "\n";
@@ -3181,6 +3194,7 @@
                 } else {
                     echo '                           <td class="gtfs-text"></td>' . "\n";
                 }
+                echo '                            <td class="gtfs-text">"consider_calendar"</td>' . "\n";
                 echo '                        </tr>' . "\n";
 
                 echo '                        <tr class="statistics-tablerow">' . "\n";
@@ -3190,6 +3204,7 @@
                 } else {
                     echo '                           <td class="gtfs-text"></td>' . "\n";
                 }
+                echo '                            <td class="gtfs-text">"prepared"</td>' . "\n";
                 echo '                        </tr>' . "\n";
 
                 echo '                        <tr class="statistics-tablerow">' . "\n";
@@ -3199,6 +3214,7 @@
                 } else {
                     echo '                           <td class="gtfs-text"></td>' . "\n";
                 }
+                echo '                            <td class="gtfs-text">"aggregated"</td>' . "\n";
                 echo '                        </tr>' . "\n";
 
                 echo '                        <tr class="statistics-tablerow">' . "\n";
@@ -3208,6 +3224,7 @@
                 } else {
                     echo '                           <td class="gtfs-text"></td>' . "\n";
                 }
+                echo '                            <td class="gtfs-text">"analyzed"</td>' . "\n";
                 echo '                        </tr>' . "\n";
 
                 echo '                        <tr class="statistics-tablerow">' . "\n";
@@ -3217,6 +3234,7 @@
                 } else {
                     echo '                           <td class="gtfs-text"></td>' . "\n";
                 }
+                echo '                            <td class="gtfs-text">"normalized"</td>' . "\n";
                 echo '                        </tr>' . "\n";
 
                 $stop_time = gettimeofday(true);
@@ -3259,16 +3277,22 @@
                     echo '                                    <tr class="statistics-tablerow">' . "\n";
                     echo '                                        <td class="gtfs-name">"network"</td>' . "\n";
                     echo '                                        <td class="gtfs-text">' . htmlspecialchars($osm["network"]) . '</td>' . "\n";
+                    echo '                                        <td class="gtfs-text">"network"</td>' . "\n";
+                    echo '                                        <td class="gtfs-text"></td>' . "\n";
                     echo '                                    </tr>' . "\n";
 
                     echo '                                    <tr class="statistics-tablerow">' . "\n";
                     echo '                                        <td class="gtfs-name">"network:short"</td>' . "\n";
                     echo '                                        <td class="gtfs-text">' . htmlspecialchars($osm["network_short"]) . '</td>' . "\n";
+                    echo '                                        <td class="gtfs-text">"network_short"</td>' . "\n";
+                    echo '                                        <td class="gtfs-text"></td>' . "\n";
                     echo '                                    </tr>' . "\n";
 
                     echo '                                    <tr class="statistics-tablerow">' . "\n";
                     echo '                                        <td class="gtfs-name">"network:guid"</td>' . "\n";
                     echo '                                        <td class="gtfs-text">' . htmlspecialchars($osm["network_guid"]) . '</td>' . "\n";
+                    echo '                                        <td class="gtfs-text">"network_guid"</td>' . "\n";
+                    echo '                                        <td class="gtfs-text"></td>' . "\n";
                     echo '                                    </tr>' . "\n";
 
                     echo '                                    <tr class="statistics-tablerow">' . "\n";
@@ -3278,11 +3302,15 @@
                     } else {
                         echo '                                       <td class="gtfs-text"></td>' . "\n";
                     }
+                    echo '                                        <td class="gtfs-text">"gtfs_agency_is_operator"</td>' . "\n";
+                    echo '                                        <td class="gtfs-text"></td>' . "\n";
                     echo '                                    </tr>' . "\n";
 
                     echo '                                    <tr class="statistics-tablerow">' . "\n";
                     echo '                                        <td class="gtfs-name">"gtfs:trip_id:like" can be taken as part of GTFS "trip_id". Regular expression to extract this part.</td>' . "\n";
                     echo '                                        <td class="gtfs-text">' . htmlspecialchars($osm["trip_id_regex"]) . '</td>' . "\n";
+                    echo '                                        <td class="gtfs-text">"trip_id_regex"</td>' . "\n";
+                    echo '                                        <td class="gtfs-text"></td>' . "\n";
                     echo '                                    </tr>' . "\n";
 
                     echo '                                    <tr class="statistics-tablerow">' . "\n";
@@ -3292,6 +3320,8 @@
                     } else {
                         echo '                                       <td class="gtfs-text"></td>' . "\n";
                     }
+                    echo '                                        <td class="gtfs-text">"gtfs_short_name_hack1"</td>' . "\n";
+                    echo '                                        <td class="gtfs-text"></td>' . "\n";
                     echo '                                    </tr>' . "\n";
 
                     echo '                                    <tr class="statistics-tablerow">' . "\n";
@@ -3301,6 +3331,8 @@
                     } else {
                         echo '                                       <td class="gtfs-text"></td>' . "\n";
                     }
+                    echo '                                        <td class="gtfs-text">"ptna_analysis"</td>' . "\n";
+                    echo '                                        <td class="gtfs-text"></td>' . "\n";
                     echo '                                    </tr>' . "\n";
 
                     if ( isset($osm["route_master_name_suggestion"]) ) {
@@ -3315,6 +3347,8 @@
                         } else {
                             echo '                                       <td class="gtfs-text">[no suggestion]</td>' . "\n";
                         }
+                        echo '                                        <td class="gtfs-text">"route_master_name_suggestion"</td>' . "\n";
+                        echo '                                        <td class="gtfs-text"></td>' . "\n";
                         echo '                                    </tr>' . "\n";
                     }
 
@@ -3330,6 +3364,8 @@
                         } else {
                             echo '                                       <td class="gtfs-text">[no suggestion]</td>' . "\n";
                         }
+                        echo '                                        <td class="gtfs-text">"route_name_suggestion"</td>' . "\n";
+                        echo '                                        <td class="gtfs-text"></td>' . "\n";
                         echo '                                    </tr>' . "\n";
                     }
 
@@ -3342,14 +3378,16 @@
                             echo '                                       <td class="gtfs-text">' . htmlspecialchars($osm["stop_name_delimiter"]) . '</td>' . "\n";
                         }
                     } else {
-                        echo '                                       <td class="gtfs-text">, [default value]</td>' . "\n";
+                        echo '                                       <td class="gtfs-text">,</td>' . "\n";
                     }
+                    echo '                                        <td class="gtfs-text">"stop_name_delimiter"</td>' . "\n";
+                    echo '                                        <td class="gtfs-text">,</td>' . "\n";
                     echo '                                    </tr>' . "\n";
 
                     # from gtfs-compare.js line ~65 : const UrlParamsWhichCanBeForwarded = [ 'lang', 'ws', 'wn', 'wrn', 'wsi', 'wri', 'wgs', 'wgf', 'wd0', 'd0', 'wd1', 'd0', 'wd2', 'd2', 'wdiff', 'ddiff', 'nodiff' ];
 
                     echo '                                    <tr class="statistics-tablerow">' . "\n";
-                    echo '                                        <td class="gtfs-name">"ddiff" : distance [metres] for ...</td>' . "\n";
+                    echo '                                        <td class="gtfs-name">Distance [metres] for ...</td>' . "\n";
                     if ( isset($osm["ddiff"]) && $osm["ddiff"] != '' ) {
                         if ( $osm["ddiff"] == 0 ) {
                             echo '                                       <td class="gtfs-text">0 [disabled]</td>' . "\n";
@@ -3357,11 +3395,13 @@
                             echo '                                       <td class="gtfs-text">' . htmlspecialchars($osm["ddiff"]) . '</td>' . "\n";
                         }
                     } else {
-                        echo '                                       <td class="gtfs-text">100 [default value]</td>' . "\n";
+                        echo '                                       <td class="gtfs-text">100</td>' . "\n";
                     }
+                    echo '                                        <td class="gtfs-text">"ddiff"</td>' . "\n";
+                    echo '                                        <td class="gtfs-text">100</td>' . "\n";
                     echo '                                    </tr>' . "\n";
                     echo '                                    <tr class="statistics-tablerow">' . "\n";
-                    echo '                                        <td class="gtfs-name">"wdiff" : weight for comparison of ...</td>' . "\n";
+                    echo '                                        <td class="gtfs-name">Weight for comparison of ...</td>' . "\n";
                     if ( isset($osm["wdiff"]) && $osm["wdiff"] != '' ) {
                         if ( $osm["wdiff"] == 0 ) {
                             echo '                                       <td class="gtfs-text">0 [disabled]</td>' . "\n";
@@ -3369,11 +3409,13 @@
                             echo '                                       <td class="gtfs-text">' . htmlspecialchars($osm["wdiff"]) . '</td>' . "\n";
                         }
                     } else {
-                        echo '                                       <td class="gtfs-text">15 [default value]</td>' . "\n";
+                        echo '                                       <td class="gtfs-text">15</td>' . "\n";
                     }
+                    echo '                                        <td class="gtfs-text">"wdiff"</td>' . "\n";
+                    echo '                                        <td class="gtfs-text">15</td>' . "\n";
                     echo '                                    </tr>' . "\n";
                     echo '                                    <tr class="statistics-tablerow">' . "\n";
-                    echo '                                        <td class="gtfs-name">"wn" : weight for comparison of GTFS \'stop_name\' versus OSM platform \'name\'</td>' . "\n";
+                    echo '                                        <td class="gtfs-name">Weight for comparison of GTFS \'stop_name\' versus OSM platform \'name\'</td>' . "\n";
                     if ( isset($osm["wn"]) && $osm["wn"] != '' ) {
                         if ( $osm["wn"] == 0 ) {
                             echo '                                       <td class="gtfs-text">0 [disabled]</td>' . "\n";
@@ -3381,8 +3423,10 @@
                             echo '                                       <td class="gtfs-text">' . htmlspecialchars($osm["wn"]) . '</td>' . "\n";
                         }
                     } else {
-                        echo '                                       <td class="gtfs-text">2 [default value]</td>' . "\n";
+                        echo '                                       <td class="gtfs-text">2</td>' . "\n";
                     }
+                    echo '                                        <td class="gtfs-text">"wn"</td>' . "\n";
+                    echo '                                        <td class="gtfs-text">2</td>' . "\n";
                     echo '                                    </tr>' . "\n";
 
                }

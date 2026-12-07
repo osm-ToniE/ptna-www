@@ -28,6 +28,7 @@
     $duration += CreateGtfsEntry( "CA-MB-WT" );
     $duration += CreateGtfsEntry( "CA-NB-CT" );
     $duration += CreateGtfsEntry( "CA-ON-GRT" );
+    $duration += CreateGtfsEntry( "CA-ON-GT" );
     $duration += CreateGtfsEntry( "CA-ON-LTC" );
     $duration += CreateGtfsEntry( "CA-ON-TTC" );
     $duration += CreateGtfsEntry( "CA-ON-YRT" );

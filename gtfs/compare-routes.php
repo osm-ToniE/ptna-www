@@ -104,9 +104,15 @@
                                     <tr><th class="compare-routes-tbody" style="background-color: #6aef00;">Bright Green</th>
                                         <td><span style="display: inline-block; width: 1.3em; text-align: right">0</span> <= score < <span style="display: inline-block; width: 1.3em; text-align: right">2</span></td>
                                         <td></td>
-                                        <td rowspan=5>a list of individual scores.</td>
-                                        <td rowspan=5>If this page here compares a GTFS route with an OSM route_master, then a click will start a detailed analysis comparing a GTFS trip with an OSM route.<br />
-                                                      If this page here compares two GTFS routes, then a click will start a detailed analysis comparing two GTFS trips.
+                                        <td rowspan=5>a list of individual scores</td>
+                                        <td rowspan=5>
+<?php
+                                            if ( $osm_relation ) {
+                                                echo 'A click will start a detailed analysis comparing a GTFS trip with an OSM route' . "\n";
+                                            } else {
+                                                echo 'A click will start a detailed analysis comparing two GTFS trips' . "\n";
+                                            }
+?>
                                         </td>
                                     </tr>
                                     <tr><th style="background-color: #aecd00;">Sheen Green</th>

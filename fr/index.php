@@ -246,7 +246,7 @@
                         <strong>Note : La liste sera publiée sous licence <a href="https://www.gnu.org/licenses/gpl.html">GPL 3</a>.</strong>
                     </p>
                     <p>
-                        Exemple : Lignes de <a href="https://wiki.openstreetmap.org/wiki/M%C3%BCnchen/Transportation/MVV-Linien-gesamt">Münchner Verkehrs- und Tarifverbund</a> (en allemand) dans le Wiki OSM
+                        Exemple : Lignes de <a href="https://wiki.openstreetmap.org/wiki/M%C3%BCnchen/Transportation/MVV-Linien-gesamt">Münchner VerkehrsVerbund</a> (en allemand) dans le Wiki OSM
                     </p>
                 </div> <!-- "routesdescription" -->
 
@@ -299,7 +299,7 @@
                             Lorem ipsum dolor sit amet, consectetur adipisici elit, …
                         </p>
                         <p>
-                            Exemple : <a href="/results/DE/BY/DE-BY-MVV-Analysis.html#A1">Münchner Verkehrs- und Tarifverbund</a>
+                            Exemple : <a href="/results/DE/BY/DE-BY-MVV-Analysis.html#A1">Münchner VerkehrsVerbund</a>
                         </p>
                     </div> <!-- "analysisdate" -->
 
@@ -309,7 +309,7 @@
                             Lorem ipsum dolor sit amet, consectetur adipisici elit, …
                         </p>
                         <p>
-                            Exemple : <a href="/results/DE/BY/DE-BY-MVV-Analysis.html#A2">Münchner Verkehrs- und Tarifverbund</a>
+                            Exemple : <a href="/results/DE/BY/DE-BY-MVV-Analysis.html#A2">Münchner VerkehrsVerbund</a>
                         </p>
                     </div> <!-- "analysisroutes" -->
 

@@ -244,7 +244,7 @@
                         <strong>Beachte: Die Liste wird unter der <a href="https://www.gnu.org/licenses/gpl.html">GPL 3</a> veröffentlicht.</strong>
                     </p>
                     <p>
-                        Beispiel: Linien des <a href="https://wiki.openstreetmap.org/wiki/M%C3%BCnchen/Transportation/MVV-Linien-gesamt">Münchner Verkehrs- und Tarifverbund</a> im OSM Wiki
+                        Beispiel: Linien des <a href="https://wiki.openstreetmap.org/wiki/M%C3%BCnchen/Transportation/MVV-Linien-gesamt">Münchner VerkehrsVerbund</a> im OSM Wiki
                     </p>
                 </div> <!-- "routesdescription" -->
 
@@ -294,7 +294,7 @@
                         </p>
 		            </div> <!-- searchoutput -->
                     <p>
-                        Beispiel: Overpass-API query für <a href="https://wiki.openstreetmap.org/wiki/Talk:M%C3%BCnchen/Transportation/Analyse#Overpass-API_Abfrage">Münchner Verkehrs- und Tarifverbund</a>
+                        Beispiel: Overpass-API query für <a href="https://wiki.openstreetmap.org/wiki/Talk:M%C3%BCnchen/Transportation/Analyse#Overpass-API_Abfrage">Münchner VerkehrsVerbund</a>
                     </p>
                 </div> <!-- "overpass" -->
 
@@ -304,7 +304,7 @@
                         Lorem ipsum dolor sit amet, consectetur adipisici elit, …
                     </p>
                     <p>
-                        Beispiel: Optionen für <a href="https://wiki.openstreetmap.org/wiki/Talk:M%C3%BCnchen/Transportation/Analyse#Auswertungsoptionen">Münchner Verkehrs- und Tarifverbund</a>
+                        Beispiel: Optionen für <a href="https://wiki.openstreetmap.org/wiki/Talk:M%C3%BCnchen/Transportation/Analyse#Auswertungsoptionen">Münchner VerkehrsVerbund</a>
                     </p>
                 </div> <!-- "#analysissettings" -->
 
@@ -320,7 +320,7 @@
                             Lorem ipsum dolor sit amet, consectetur adipisici elit, …
                         </p>
                         <p>
-                            Beispiel: <a href="/results/DE/BY/DE-BY-MVV-Analysis.html#A1">Münchner Verkehrs- und Tarifverbund</a>
+                            Beispiel: <a href="/results/DE/BY/DE-BY-MVV-Analysis.html#A1">Münchner VerkehrsVerbund</a>
                         </p>
                     </div> <!-- "analysisdate" -->
 
@@ -330,7 +330,7 @@
                             Lorem ipsum dolor sit amet, consectetur adipisici elit, …
                         </p>
                         <p>
-                            Beispiel: <a href="/results/DE/BY/DE-BY-MVV-Analysis.html#A2">Münchner Verkehrs- und Tarifverbund</a>
+                            Beispiel: <a href="/results/DE/BY/DE-BY-MVV-Analysis.html#A2">Münchner VerkehrsVerbund</a>
                         </p>
                     </div> <!-- "analysisroutes" -->
 

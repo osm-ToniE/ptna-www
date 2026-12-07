@@ -115,6 +115,7 @@ code             { font-weight: 500; font-size: 1.1em; }
 .gtfs-distance            { text-align:right;  }
 .gtfs-button              { text-align:right;  }
 .gtfs-stop-id             { text-align:center; }
+.gtfs-stop-code           { text-align:center; }
 .gtfs-platform-code       { text-align:center; }
 .gtfs-date                { text-align:center; }
 .gtfs-dateold             { text-align:center; background-color: orange; }
