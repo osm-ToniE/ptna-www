@@ -2,7 +2,7 @@
 <!DOCTYPE html>
 <html lang="en">
 
-<?php $title="Results"; $inc_lang='../../en/'; include $inc_lang.'html-head.inc'; ?>
+<?php $inc_lang='../../en/'; require_once($_SERVER["DOCUMENT_ROOT"] . "/translator.inc"); $t = ptna_translator($inc_lang); $title = $t->trans("results"); include $inc_lang.'html-head.inc'; ?>
 
 <?php include('../../script/entries.php'); ?>
 
@@ -23,35 +23,35 @@
                 </thead>
                 <tbody>
 
-                    <?php CreateNewFullEntry( "IN-DL-Delhi", "en", "Configuration" ); ?>
+                    <?php CreateNewFullEntry( "IN-DL-Delhi", "en", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "IN-GJ-Ahmedabad", "en", "Configuration" ); ?>
+                    <?php CreateNewFullEntry( "IN-GJ-Ahmedabad", "en", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "IN-HR-Gurgaon", "en", "Configuration" ); ?>
+                    <?php CreateNewFullEntry( "IN-HR-Gurgaon", "en", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "IN-KA-Bengaluru", "en", "Configuration" ); ?>
+                    <?php CreateNewFullEntry( "IN-KA-Bengaluru", "en", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "IN-KL-Kochi", "en", "Configuration" ); ?>
+                    <?php CreateNewFullEntry( "IN-KL-Kochi", "en", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "IN-MH-Mumbai", "en", "Configuration" ); ?>
+                    <?php CreateNewFullEntry( "IN-MH-Mumbai", "en", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "IN-MH-Nagpur", "en", "Configuration" ); ?>
+                    <?php CreateNewFullEntry( "IN-MH-Nagpur", "en", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "IN-MH-Pune", "en", "Configuration" ); ?>
+                    <?php CreateNewFullEntry( "IN-MH-Pune", "en", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "IN-RJ-Jaipur", "en", "Configuration" ); ?>
+                    <?php CreateNewFullEntry( "IN-RJ-Jaipur", "en", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "IN-TN-Chennai", "en", "Configuration" ); ?>
+                    <?php CreateNewFullEntry( "IN-TN-Chennai", "en", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "IN-TS-Hyderabad", "en", "Configuration" ); ?>
+                    <?php CreateNewFullEntry( "IN-TS-Hyderabad", "en", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "IN-UP-Kanpur", "en", "Configuration" ); ?>
+                    <?php CreateNewFullEntry( "IN-UP-Kanpur", "en", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "IN-UP-Lucknow", "en", "Configuration" ); ?>
+                    <?php CreateNewFullEntry( "IN-UP-Lucknow", "en", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "IN-UP-Noida", "en", "Configuration" ); ?>
+                    <?php CreateNewFullEntry( "IN-UP-Noida", "en", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "IN-WB-Kolkata", "en", "Configuration" ); ?>
+                    <?php CreateNewFullEntry( "IN-WB-Kolkata", "en", $t->trans("configuration") ); ?>
 
                 </tbody>
             </table>

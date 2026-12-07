@@ -2,7 +2,7 @@
 <!DOCTYPE html>
 <html lang="sl">
 
-<?php $title="Results"; $inc_lang='../../sl/'; include $inc_lang.'html-head.inc'; ?>
+<?php $inc_lang='../../sl/'; require_once($_SERVER["DOCUMENT_ROOT"] . "/translator.inc"); $t = ptna_translator($inc_lang); $title = $t->trans("results"); include $inc_lang.'html-head.inc'; ?>
 
 <?php include('../../script/entries.php'); ?>
 
@@ -23,7 +23,7 @@
                 </thead>
                 <tbody>
 
-                <?php CreateNewFullEntry( "SI-Ljubljana-LPP", "sl", "Konfiguracija" ); ?>
+                <?php CreateNewFullEntry( "SI-Ljubljana-LPP", "sl", $t->trans("configuration") ); ?>
 
                 </tbody>
             </table>

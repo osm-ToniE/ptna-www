@@ -1,10 +1,11 @@
+<?php require_once($_SERVER["DOCUMENT_ROOT"] . "/translator.inc"); $tr = ptna_translator(__DIR__); ?>
             <p>
-                La prima colonna include un collegamento ai risultati dell'analisi.
+                <?= $tr->trans('results_intro_1') ?>
             </p>
             <p>
-                La colonna "Ultime modifiche" si collega a una pagina HTML che mostra le differenze con i risultati dell'ultima analisi.
-                Questi sono colorati, puoi usare i pulsanti di navigazione <img class="diff-navigate" src="/img/diff-navigate.png" alt="Navigation"> in basso a destra o i caratteri 'j' (avanti) e 'k' (indietro) per saltare da una differenza all'altra.
-                Questa colonna include la data dell'ultima analisi in cui sono emerse modifiche rilevanti.
-                Le date precedenti indicano che non ci sono stati cambiamenti nei risultati. Tuttavia, i dati sono stati analizzati come indicato nella colonna "Data dell'analisi".
+                <?= $tr->trans('results_intro_2') ?>
             </p>
 
+            <p>
+                <?= $tr->trans('results_intro_3') ?>
+            </p>

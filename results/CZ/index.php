@@ -2,7 +2,7 @@
 <!DOCTYPE html>
 <html lang="cs">
 
-<?php $title="Analýzy"; $inc_lang='../../cs/'; include $inc_lang.'html-head.inc'; ?>
+<?php $inc_lang='../../cs/'; require_once($_SERVER["DOCUMENT_ROOT"] . "/translator.inc"); $t = ptna_translator($inc_lang); $title = $t->trans("results"); include $inc_lang.'html-head.inc'; ?>
 
 <?php include('../../script/entries.php'); ?>
 
@@ -23,9 +23,9 @@
                 </thead>
                 <tbody>
 
-                <?php CreateNewFullEntry( "CZ-10-PID", "cs", "Konfigurace" ); ?>
+                <?php CreateNewFullEntry( "CZ-10-PID", "cs", $t->trans("configuration") ); ?>
 
-                <?php CreateNewFullEntry( "CZ-64-IDS_JMK", "cs", "Konfigurace" ); ?>
+                <?php CreateNewFullEntry( "CZ-64-IDS_JMK", "cs", $t->trans("configuration") ); ?>
 
 </tbody>
             </table>

@@ -2,7 +2,7 @@
 <!DOCTYPE html>
 <html lang="pl-PL">
 
-<?php $title="Results"; $inc_lang='../../pl_PL/'; include $inc_lang.'html-head.inc'; ?>
+<?php $inc_lang='../../pl_PL/'; require_once($_SERVER["DOCUMENT_ROOT"] . "/translator.inc"); $t = ptna_translator($inc_lang); $title = $t->trans("results"); include $inc_lang.'html-head.inc'; ?>
 
 <?php include('../../script/entries.php'); ?>
 
@@ -23,10 +23,10 @@
                 </thead>
                 <tbody>
 
-                <?php CreateNewFullEntry( "PL-02-MPK-Wroclaw", "pl_PL", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "PL-14-ZTM-Warszawa", "pl_PL", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "PL-24-Koleje-Slaskie", "pl_PL", "Configuration" ); ?>
-                <?php CreateNewFullEntry( "PL-24-Transport-GZM", "pl_PL", "Configuration" ); ?>
+                <?php CreateNewFullEntry( "PL-02-MPK-Wroclaw", "pl_PL", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "PL-14-ZTM-Warszawa", "pl_PL", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "PL-24-Koleje-Slaskie", "pl_PL", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "PL-24-Transport-GZM", "pl_PL", $t->trans("configuration") ); ?>
 
                 </tbody>
             </table>

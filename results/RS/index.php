@@ -2,7 +2,7 @@
 <!DOCTYPE html>
 <html lang="sr">
 
-<?php $title="Results"; $inc_lang='../../sr/'; include $inc_lang.'html-head.inc'; ?>
+<?php $inc_lang='../../sr/'; require_once($_SERVER["DOCUMENT_ROOT"] . "/translator.inc"); $t = ptna_translator($inc_lang); $title = $t->trans("results"); include $inc_lang.'html-head.inc'; ?>
 
 <?php include('../../script/entries.php'); ?>
 
@@ -23,15 +23,15 @@
                 </thead>
                 <tbody>
 
-                <?php CreateNewFullEntry( "RS-00-Beograd", "sr", "Конфигурација" ); ?>
+                <?php CreateNewFullEntry( "RS-00-Beograd", "sr", $t->trans("configuration") ); ?>
 
-                <?php CreateNewFullEntry( "RS-01-SUTRANS", "sr", "Конфигурација" ); ?>
+                <?php CreateNewFullEntry( "RS-01-SUTRANS", "sr", $t->trans("configuration") ); ?>
 
-                <?php CreateNewFullEntry( "RS-12-KGBUS", "sr", "Конфигурација" ); ?>
+                <?php CreateNewFullEntry( "RS-12-KGBUS", "sr", $t->trans("configuration") ); ?>
 
-                <?php CreateNewFullEntry( "RS-16-GP-UZICE", "sr", "Конфигурација" ); ?>
+                <?php CreateNewFullEntry( "RS-16-GP-UZICE", "sr", $t->trans("configuration") ); ?>
 
-                <?php CreateNewFullEntry( "RS-20-JGP-NIS", "sr", "Конфигурација" ); ?>
+                <?php CreateNewFullEntry( "RS-20-JGP-NIS", "sr", $t->trans("configuration") ); ?>
 
 </tbody>
             </table>
