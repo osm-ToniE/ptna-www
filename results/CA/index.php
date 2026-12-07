@@ -30,6 +30,7 @@
                 <?php CreateNewFullEntry( "CA-ON-BT", "en", $t->trans("configuration") ); ?>
                 <?php CreateNewFullEntry( "CA-ON-GOT", "en", $t->trans("configuration") ); ?>
                 <?php CreateNewFullEntry( "CA-ON-GRT", "en", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "CA-ON-GT", "en", $t->trans("configuration") ); ?>
                 <?php CreateNewFullEntry( "CA-ON-HSR", "en", $t->trans("configuration") ); ?>
                 <?php CreateNewFullEntry( "CA-ON-LTC", "en", $t->trans("configuration") ); ?>
                 <?php CreateNewFullEntry( "CA-ON-MiWay", "en", $t->trans("configuration") ); ?>

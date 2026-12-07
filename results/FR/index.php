@@ -165,6 +165,7 @@
                     <?php CreateNewFullEntry("FR-PAC-Zou", "fr", $t->trans("configuration") ); ?>
                     <?php CreateNewFullEntry("FR-PDL-Aleop_44", "fr", $t->trans("configuration") ); ?>
                     <?php CreateNewFullEntry("FR-PDL-Irigo", "fr", $t->trans("configuration") ); ?>
+                    <?php CreateNewFullEntry("FR-PDL-SETRAM", "fr", $t->trans("configuration") ); ?>
                 </tbody>
             </table>
 

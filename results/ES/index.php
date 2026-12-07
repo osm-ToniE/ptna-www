@@ -31,6 +31,8 @@
 
                     <?php CreateNewFullEntry( "ES-AR-Z-Tranvia", "es", $t->trans("configuration") ); ?>
 
+                    <?php CreateNewFullEntry( "ES-CL-VA-AUVASA", "es", $t->trans("configuration") ); ?>
+
                     <?php CreateNewFullEntry( "ES-CN-TILP", "es", $t->trans("configuration") ); ?>
 
                 </tbody>
