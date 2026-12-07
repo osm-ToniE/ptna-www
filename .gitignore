@@ -5,3 +5,6 @@
 test.php
 test-*.php
 test-*.js
+
+# ignore Symfony files
+vendor/

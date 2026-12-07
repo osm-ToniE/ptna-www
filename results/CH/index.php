@@ -2,7 +2,7 @@
 <!DOCTYPE html>
 <html lang="en">
 
-<?php $title="Results"; $inc_lang='../../en/'; include $inc_lang.'html-head.inc'; ?>
+<?php $inc_lang='../../en/'; require_once($_SERVER["DOCUMENT_ROOT"] . "/translator.inc"); $t = ptna_translator($inc_lang); $title = $t->trans("results"); include $inc_lang.'html-head.inc'; ?>
 
 <?php include('../../script/entries.php'); ?>
 
@@ -34,27 +34,27 @@
                 </thead>
                 <tbody>
 
-                    <?php CreateNewFullEntry( "CH-KtGR", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "CH-KtGR", "de", $t->trans("configuration", [], null, "de") ); ?>
 
-                    <?php CreateNewFullEntry( "CH-KtUR", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "CH-KtUR", "de", $t->trans("configuration", [], null, "de") ); ?>
 
-                    <?php CreateNewFullEntry( "CH-OTV", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "CH-OTV", "de", $t->trans("configuration", [], null, "de") ); ?>
 
-                    <?php CreateNewFullEntry( "CH-TNW", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "CH-TNW", "de", $t->trans("configuration", [], null, "de") ); ?>
 
-                    <?php CreateNewFullEntry( "CH-TVAG", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "CH-TVAG", "de", $t->trans("configuration", [], null, "de") ); ?>
 
-                    <?php CreateNewFullEntry( "CH-TVBESO", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "CH-TVBESO", "de", $t->trans("configuration", [], null, "de") ); ?>
 
-                    <?php CreateNewFullEntry( "CH-TVLU", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "CH-TVLU", "de", $t->trans("configuration", [], null, "de") ); ?>
 
-                    <?php CreateNewFullEntry( "CH-TVOEng", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "CH-TVOEng", "de", $t->trans("configuration", [], null, "de") ); ?>
 
-                    <?php CreateNewFullEntry( "CH-TVSZ", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "CH-TVSZ", "de", $t->trans("configuration", [], null, "de") ); ?>
 
-                    <?php CreateNewFullEntry( "CH-TVZG", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "CH-TVZG", "de", $t->trans("configuration", [], null, "de") ); ?>
 
-                    <?php CreateNewFullEntry( "CH-ZVV", "de", "Konfiguration" ); ?>
+                    <?php CreateNewFullEntry( "CH-ZVV", "de", $t->trans("configuration", [], null, "de") ); ?>
 
                 </tbody>
             </table>
@@ -71,17 +71,17 @@
                 </thead>
                 <tbody>
 
-                    <?php CreateNewFullEntry( "CH-CTGE", "fr", "Configuration" ); ?>
+                    <?php CreateNewFullEntry( "CH-CTGE", "fr", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "CH-CTIFR", "fr", "Configuration" ); ?>
+                    <?php CreateNewFullEntry( "CH-CTIFR", "fr", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "CH-CTNE", "fr", "Configuration" ); ?>
+                    <?php CreateNewFullEntry( "CH-CTNE", "fr", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "CH-CTV", "fr", "Configuration" ); ?>
+                    <?php CreateNewFullEntry( "CH-CTV", "fr", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "CH-CtVS", "fr", "Configuration" ); ?>
+                    <?php CreateNewFullEntry( "CH-CtVS", "fr", $t->trans("configuration") ); ?>
 
-                    <?php CreateNewFullEntry( "CH-Vagabond", "fr", "Configuration" ); ?>
+                    <?php CreateNewFullEntry( "CH-Vagabond", "fr", $t->trans("configuration") ); ?>
 
                 </tbody>
             </table>
@@ -98,7 +98,7 @@
                 </thead>
                 <tbody>
 
-                    <?php CreateNewFullEntry( "CH-CTM", "it", "Configurazione" ); ?>
+                    <?php CreateNewFullEntry( "CH-CTM", "it", $t->trans("configuration", [], null, "it") ); ?>
 
                 </tbody>
             </table>

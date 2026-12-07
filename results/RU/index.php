@@ -2,7 +2,7 @@
 <!DOCTYPE html>
 <html lang="ru">
 
-<?php $title="Results"; $inc_lang='../../ru/'; include $inc_lang.'html-head.inc'; ?>
+<?php $inc_lang='../../ru/'; require_once($_SERVER["DOCUMENT_ROOT"] . "/translator.inc"); $t = ptna_translator($inc_lang); $title = $t->trans("results"); include $inc_lang.'html-head.inc'; ?>
 
 <?php include('../../script/entries.php'); ?>
 
@@ -23,7 +23,7 @@
                 </thead>
                 <tbody>
 
-                    <?php CreateNewFullEntry( "RU-SPB-TransportSpb", "ru", "Конфигурация" ); ?>
+                    <?php CreateNewFullEntry( "RU-SPB-TransportSpb", "ru", $t->trans("configuration") ); ?>
 
                 </tbody>
             </table>
