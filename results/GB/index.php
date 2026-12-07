@@ -13,7 +13,7 @@
 
         <main id="main" class="results">
 
-            <h2 id="GB"><img src="/img/GreatBritain32.png"  class="flagimg" alt="Flag of the United Kingdom" /> Results for the United Kingdom</h2>
+            <h2 id="GB"><img src="/img/GB.svg"  class="flagimg" alt="Flag of the United Kingdom" height="32" /> Results for the United Kingdom</h2>
 
 <?php include $inc_lang.'results-head.inc' ?>
 

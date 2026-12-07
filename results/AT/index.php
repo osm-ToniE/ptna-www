@@ -13,7 +13,7 @@
 
         <main id="main" class="results">
 
-        <h2 id="AT"><img src="/img/Austria32.png"  class="flagimg" alt="Flagge Österreich" /> Auswertungen für Österreich</h2>
+        <h2 id="AT"><img src="/img/AT.svg"  class="flagimg" alt="Flagge Österreich" height="32" /> Auswertungen für Österreich</h2>
 
 <?php include $inc_lang.'results-head.inc' ?>
 

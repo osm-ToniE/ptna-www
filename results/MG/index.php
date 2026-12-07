@@ -13,7 +13,7 @@
 
         <main id="main" class="results">
 
-            <h2 id="MG"><img src="/img/Madagascar32.png"  class="flagimg" alt="flag of Madagaska" /> Results for Madagascar</h2>
+            <h2 id="MG"><img src="/img/MG.svg"  class="flagimg" alt="flag of Madagaska" height="32" /> Results for Madagascar</h2>
 
 <?php include $inc_lang.'results-head.inc' ?>
 

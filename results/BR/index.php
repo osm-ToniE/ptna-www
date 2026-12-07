@@ -13,7 +13,7 @@
 
         <main id="main" class="results">
 
-            <h2 id="BR"><img src="/img/Brasil32.png"  class="flagimg" alt="bandeira do brasil" /> Resultados sobre Brasil</h2>
+            <h2 id="BR"><img src="/img/BR.svg"  class="flagimg" alt="bandeira do brasil" height="32" /> Resultados sobre Brasil</h2>
 
 <?php include $inc_lang.'results-head.inc' ?>
 

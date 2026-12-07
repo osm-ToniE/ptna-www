@@ -13,7 +13,7 @@
 
         <main id="main" class="results">
 
-            <h2 id="ID"><img src="/img/Indonesia32.png"  class="flagimg" alt="Flag of Indonesia" /> Hasil untuk Indonesia</h2>
+            <h2 id="ID"><img src="/img/ID.svg"  class="flagimg" alt="Flag of Indonesia" height="32" /> Hasil untuk Indonesia</h2>
 
 <?php include $inc_lang.'results-head.inc' ?>
 

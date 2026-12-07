@@ -13,7 +13,7 @@
 
         <main id="main" class="results">
 
-            <h2 id="FR"><img src="/img/France32.png"  class="flagimg" alt="Drapeau français" /> Résultats pour la France</h2>
+            <h2 id="FR"><img src="/img/FR.svg"  class="flagimg" alt="Drapeau français" height="32" /> Résultats pour la France</h2>
 
 <?php include $inc_lang.'results-head.inc' ?>
 

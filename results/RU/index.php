@@ -13,7 +13,7 @@
 
         <main id="main" class="results">
 
-            <h2 id="RU"><img src="/img/Russia32.png" class="flagimg" alt="Флаг России" /> Результаты для России</h2>
+            <h2 id="RU"><img src="/img/RU.svg" class="flagimg" alt="Флаг России" height="32" /> Результаты для России</h2>
 
 <?php include $inc_lang.'results-head.inc' ?>
 

@@ -44,7 +44,7 @@
                 }
             ?>
 
-            <h2 id="CL"><a href="index.php"><img src="/img/Chile32.png"  class="flagimg" alt="bandera Chile" /></a> GTFS Analysis for <?php if ( $feed && $route_id != '' && $route_short_name != '' ) { echo '<a href="routes.php?feed=' . urlencode($feed) . '&release_date=' . urlencode($release_date) . '">' . htmlspecialchars($feed_and_release) . '</a> Route "' . htmlspecialchars($route_short_name) . '"'; } else { echo "Chile"; } ?></h2>
+            <h2 id="CL"><a href="index.php"><img src="/img/CL.svg"  class="flagimg" alt="bandera Chile" height="32" /></a> GTFS Analysis for <?php if ( $feed && $route_id != '' && $route_short_name != '' ) { echo '<a href="routes.php?feed=' . urlencode($feed) . '&release_date=' . urlencode($release_date) . '">' . htmlspecialchars($feed_and_release) . '</a> Route "' . htmlspecialchars($route_short_name) . '"'; } else { echo "Chile"; } ?></h2>
             <div class="indent">
 
                 <h3 id="feeds">Available GTFS sources</h3>

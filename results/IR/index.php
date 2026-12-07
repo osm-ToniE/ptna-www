@@ -13,7 +13,7 @@
 
         <main id="main" class="results">
 
-            <h2 id="IR"><img src="/img/Iran32.png"  class="flagimg" alt="flag of Iran" /> Results for Iran</h2>
+            <h2 id="IR"><img src="/img/IR.svg"  class="flagimg" alt="flag of Iran" height="32" /> Results for Iran</h2>
 
 <?php include $inc_lang.'results-head.inc' ?>
 

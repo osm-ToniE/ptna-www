@@ -15,9 +15,9 @@
         <main id="main" class="results">
 
 <?php if ( isset($_GET['gtfs']) && $_GET['gtfs'] ) { ?>
-            <h2 id="logging"><img src="/img/GreatBritain16.png"  class="flagimg" alt="Union Jack" /> GTFS Update Logs</h2>
+            <h2 id="logging"><img src="/img/GB.svg"  class="flagimg" alt="Union Jack" height="16" /> GTFS Update Logs</h2>
 <?php } else { ?>
-            <h2 id="logging"><img src="/img/GreatBritain16.png"  class="flagimg" alt="Union Jack" /> Analysis Logs</h2>
+            <h2 id="logging"><img src="/img/GB.svg"  class="flagimg" alt="Union Jack" height="16" /> Analysis Logs</h2>
 <?php } ?>
             <pre>
 <?php

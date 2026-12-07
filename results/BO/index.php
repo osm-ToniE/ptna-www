@@ -13,7 +13,7 @@
 
         <main id="main" class="results">
 
-            <h2 id="BO"><img src="/img/Bolivia32.png"  class="flagimg" alt="bandera Bolivia" /> Resultados para Bolivia</h2>
+            <h2 id="BO"><img src="/img/BO.svg"  class="flagimg" alt="bandera Bolivia" height="32" /> Resultados para Bolivia</h2>
 
 <?php include $inc_lang.'results-head.inc' ?>
 

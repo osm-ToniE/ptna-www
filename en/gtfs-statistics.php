@@ -25,7 +25,7 @@
 
         <main id="main" class="results">
 
-            <h2 id="gtfs-statistics"><img src="/img/GreatBritain16.png"  class="flagimg" alt="Union Jack" /> GTFS Statistics</h2>
+            <h2 id="gtfs-statistics"><img src="/img/GB.svg"  class="flagimg" alt="Union Jack" height="16" /> GTFS Statistics</h2>
             <p>
                 Server Load: <code><?php StatisticsPrintServerLoad();?></code><br />
                 Disk Load:   <code><?php StatisticsPrintDiskLoad();?></code>

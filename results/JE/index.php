@@ -13,7 +13,7 @@
 
         <main id="main" class="results">
 
-            <h2 id="JE"><img src="/img/Jersey32.png"  class="flagimg" alt="Flag of Jersey" /> Results for Jersey</h2>
+            <h2 id="JE"><img src="/img/JE.svg"  class="flagimg" alt="Flag of Jersey" height="32" /> Results for Jersey</h2>
 
 <?php include $inc_lang.'results-head.inc' ?>
 

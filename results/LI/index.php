@@ -13,7 +13,7 @@
 
         <main id="main" class="results">
 
-        <h2 id="LI"><img src="/img/Liechtenstein32.png"  class="flagimg" alt="Flagge Liechtenstein" /> Auswertungen für Liechtenstein</h2>
+        <h2 id="LI"><img src="/img/LI.svg"  class="flagimg" alt="Flagge Liechtenstein" height="32" /> Auswertungen für Liechtenstein</h2>
 
             <?php include $inc_lang.'results-head.inc' ?>
 

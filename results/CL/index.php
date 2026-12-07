@@ -13,7 +13,7 @@
 
         <main id="main" class="results">
 
-            <h2 id="CL"><img src="/img/Chile32.png"  class="flagimg" alt="bandera Chile" /> Resultados para Chile</h2>
+            <h2 id="CL"><img src="/img/CL.svg"  class="flagimg" alt="bandera Chile" height="32" /> Resultados para Chile</h2>
 
 <?php include $inc_lang.'results-head.inc' ?>
 

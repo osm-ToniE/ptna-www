@@ -13,7 +13,7 @@
 
         <main id="main" class="results">
 
-            <h2 id="NZ"><img src="/img/NewZealand32.png"  class="flagimg" alt="Flag of New Zealand" /> Results for New Zealand</h2>
+            <h2 id="NZ"><img src="/img/NZ.svg"  class="flagimg" alt="Flag of New Zealand" height="32" /> Results for New Zealand</h2>
 
 <?php include $inc_lang.'results-head.inc' ?>
 

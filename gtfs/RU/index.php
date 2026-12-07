@@ -14,7 +14,7 @@
 <?php $duration = 0; ?>
         <main id="main" class="results">
 
-            <h2 id="RU"><a href="index.php"><img src="/img/Russia32.png"  class="flagimg" alt="Флаг России" /></a> Анализ GTFS для России</h2>
+            <h2 id="RU"><a href="index.php"><img src="/img/RU.svg"  class="flagimg" alt="Флаг России" height="32" /></a> Анализ GTFS для России</h2>
             <div class="indent">
 <?php include $lang_dir.'gtfs-head.inc' ?>
                 <table id="gtfsRU">
