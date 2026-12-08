@@ -37,7 +37,7 @@
 
                 <p>
                     Za prenos podatkov OSM se uporablja <a href="https://wiki.openstreetmap.org/wiki/Overpass_API">Overpass API</a>.
-                    <a href="/en/index.php#overpass">Uporabljena poizvedba</a> vrne vse poti in vozlišča poti (njihove člane s podrobnostmi) iz določenega <a href="/en/index.php#searcharea">območja iskanja</a>.
+                    <a href="/en/documentation.php#overpass">Uporabljena poizvedba</a> vrne vse poti in vozlišča poti (njihove člane s podrobnostmi) iz določenega <a href="/en/documentation.php#searcharea">območja iskanja</a>.
                     Tako pridobljeni podatki omogočajo analizo linij javnega prevoza, tako da se lahko npr. preveri popolnost poti.
                     Vozlišča, poti in relacije (postajališča in ploščadi) ter njihove oznake je mogoče preveriti glede na njihovo "vlogo" v relaciji.
                 </p>
@@ -50,7 +50,7 @@
                           if ( $query ) { printf( "<p><code>%s</code></p>\n", $query ); }
                           if ( $fsize ) { printf( "<p>Ta poizvedba trenutno zagotavlja približno %.3f MB.\n</p>", $fsize / 1024 / 1024 ); }
                           if ( $rlink ) {
-                              printf( "<p>Prikaz <a href=\"/en/index.php#searcharea\">območja za iskanje</a> " );
+                              printf( "<p>Prikaz <a href=\"/en/documentation.php#searcharea\">območja za iskanje</a> " );
                               if ( $rname ) { printf( "\"<strong>%s</strong>\" ", $rname ); }
                               printf( "na zemljevidu <a href=\"%s\">OSM zemljevid</a>.</p>\n", $rlink );
                           }
@@ -64,7 +64,7 @@
             <div class="indent">
 
                 <p>
-                    <a href="/en/index.php#messages">Hude napake in komentarji</a>, o katerih poroča PTNA, se lahko nadzorujejo z različnimi <a href="/en/index.php#options">možnosti analize</a>.<br />
+                    <a href="/en/documentation.php#messages">Hude napake in komentarji</a>, o katerih poroča PTNA, se lahko nadzorujejo z različnimi <a href="/en/documentation.php#options">možnosti analize</a>.<br />
                     Tukaj je seznam možnosti analize in njihovih vrednosti.<br />
                 </p>
 

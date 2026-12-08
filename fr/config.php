@@ -37,7 +37,7 @@
 
                 <p>
                     <a href="https://wiki.openstreetmap.org/wiki/FR:Overpass_API">L'API Overpass</a> est utilisée pour télécharger les données OSM.
-                    <a href="/fr/index.php#overpass">La requête utilisée</a> renvoie tous les chemins et nœuds des itinéraires (leurs membres avec leurs détails) à partir d'une <a href = "/fr/index.php#searcharea">zone de recherche</a>.
+                    <a href="/fr/documentation.php#overpass">La requête utilisée</a> renvoie tous les chemins et nœuds des itinéraires (leurs membres avec leurs détails) à partir d'une <a href = "/fr/documentation.php#searcharea">zone de recherche</a>.
                     Les données ainsi obtenues permettent une analyse des itinéraires de transports en commun pour par exemple vérifier l'intégralité de l'itinéraire.
                     Les nœuds, voies et relations (arrêts et plateformes) ainsi que leurs attributs peuvent être vérifiés ainsi leur «rôle» dans la relation.
                 </p>
@@ -50,7 +50,7 @@
                           if ( $query ) { printf( "<p><code>%s</code></p>\n", $query ); }
                           if ( $fsize ) { printf( "<p>Cette requête fournit actuellement environ %.3f MB.\n</p>", $fsize / 1024 / 1024 ); }
                           if ( $rlink ) {
-                              printf( "<p>Afficher la <a href=\"/fr/index.php#searcharea\">zone de recherche</a> " );
+                              printf( "<p>Afficher la <a href=\"/fr/documentation.php#searcharea\">zone de recherche</a> " );
                               if ( $rname ) { printf( "\"<strong>%s</strong>\" ", $rname ); }
                               printf( "sur la <a href=\"%s\">carte OSM</a>.</p>\n", $rlink );
                           }
@@ -64,7 +64,7 @@
             <div class="indent">
 
                 <p>
-                    Les <a href="/fr/index.php#messages">erreurs et commentaires</a> signalés par PTNA peuvent être contrôlés par diverses <a href="/fr/index.php#options">options d'analyse</a>.<br />
+                    Les <a href="/fr/documentation.php#messages">erreurs et commentaires</a> signalés par PTNA peuvent être contrôlés par diverses <a href="/fr/documentation.php#options">options d'analyse</a>.<br />
                     Voici une liste des options d'analyse et leurs valeurs.<br />
                 </p>
 
