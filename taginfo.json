@@ -6,7 +6,7 @@
     "name": "PTNA - Public Transport Network Analysis",
     "description": "PTNA provides a daily analysis of public transport lines mapped in OSM. Such lines are described in OSM by relations of type 'route' and 'route_master' and the categories 'train', 'subway', 'bus'. The analyzes are carried out for selected areas and networks.",
     "project_url": "https://ptna.openstreetmap.de/",
-    "doc_url": "https://ptna.openstreetmap.de/en/index.php",
+    "doc_url": "https://ptna.openstreetmap.de/en/documentation.php",
     "icon_url": "https://ptna.openstreetmap.de/img/logo.png",
     "contact_name": "ToniE",
     "contact_email": "osm-ToniE@web.de"

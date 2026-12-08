@@ -37,7 +37,7 @@
 
                 <p>
                     The <a href="https://wiki.openstreetmap.org/wiki/Overpass_API">Overpass API</a> is used to download the OSM data.
-                    <a href="/en/index.php#overpass">The query used</a> returns all ways and nodes of the routes (their members with their details) from a defined <a href="/en/index.php#searcharea">search area</a>.
+                    <a href="/en/documentation.php#overpass">The query used</a> returns all ways and nodes of the routes (their members with their details) from a defined <a href="/en/documentation.php#searcharea">search area</a>.
                     The data thus obtained allow an analysis of the public transport lines to the effect that e.g. the route can also be checked for completeness.
                     Nodes, ways and relations (stops and platforms) and their tags can be checked against their 'role' in the relation.
                 </p>
@@ -50,7 +50,7 @@
                           if ( $query ) { printf( "<p><code>%s</code></p>\n", $query ); }
                           if ( $fsize ) { printf( "<p>This query currently delivers approximately %.3f MB.\n</p>", $fsize / 1024 / 1024 ); }
                           if ( $rlink ) {
-                              printf( "<p>Show the <a href=\"/en/index.php#searcharea\">search area</a> " );
+                              printf( "<p>Show the <a href=\"/en/documentation.php#searcharea\">search area</a> " );
                               if ( $rname ) { printf( "\"<strong>%s</strong>\" ", $rname ); }
                               printf( "on the <a href=\"%s\">OSM map</a>.</p>\n", $rlink );
                           }
@@ -64,7 +64,7 @@
             <div class="indent">
 
                 <p>
-                    The <a href="/en/index.php#messages">errors and comments</a> reported by PTNA can be controlled by a variety of <a href="/en/index.php#options">analysis options</a>.<br />
+                    The <a href="/en/documentation.php#messages">errors and comments</a> reported by PTNA can be controlled by a variety of <a href="/en/documentation.php#options">analysis options</a>.<br />
                     Here is a list of analysis options and their values.<br />
                 </p>
 

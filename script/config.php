@@ -512,13 +512,13 @@
                     foreach ( $value as $value_part ) {
                         printf( "<tr class=\"message-tablerow\"><td class=\"message-text\">" );
                         $value_part = htmlentities($value_part);
-                        printf( "<a href=\"/%s/index.php#option-%s\">%s</a></td>", $lang, $option, $option );
+                        printf( "<a href=\"/%s/documentation.php#option-%s\">%s</a></td>", $lang, $option, $option );
                         printf( "<td class=\"message-option\">%s</td></tr>\n", $value_part );
                     }
                 } else {
                     printf( "<tr class=\"message-tablerow\"><td class=\"message-text\">" );
                     $value = htmlentities($value);
-                    printf( "<a href=\"/%s/index.php#option-%s\">%s</a></td>", $lang, $option, $option );
+                    printf( "<a href=\"/%s/documentation.php#option-%s\">%s</a></td>", $lang, $option, $option );
                     printf( "<td class=\"message-option\">%s</td></tr>\n", $value );
                 }
             }
