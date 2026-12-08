@@ -2,7 +2,7 @@
 <!DOCTYPE html>
 <html lang="de">
 
-<?php $title="Dokumentation"; include "html-head.inc" ?>
+<?php $title="Dokumentation"; include('html-head.inc'); ?>
 
     <body>
       <div id="wrapper">
@@ -54,11 +54,9 @@
                                 <li><a href="#options">Auswertungsoptionen</a></li>
                                 <li><a href="#messages">Meldungen</a></li>
                                 <li><a href="#taginfo">PTNA bei 'taginfo'</a></li>
-                            </ul>
+                           </ul>
                         </li>
                     </ul>
-                </li>
-                <li><a href="#gtfsanalysis">Die GTFS Analyse</a>
                 </li>
                 <li><a href="#code">Der Code</a>
                     <ul>
@@ -91,14 +89,14 @@
                     <strong>Problem:</strong> es hapert mit der Qualität der <a class="a" href="https://wiki.openstreetmap.org/wiki/München/Transportation#Verkehrsmittel">München/Transportation</a> Seite:
                 </p>
                 <ul>
-                    <li>Vollständigkeit:
+                    <li><strong>Vollständigkeit:</strong>
                         <ul>
                             <li>wir wissen nicht, ob wir alle existierenden Buslinien des MVV auf der Seite aufgelistet haben</li>
                             <li>wir wissen nicht, ob wir Artefakte, d.h. Buslinien gemapped haben die bereits (wieder) eingestellt oder umnummeriert worden sind</li>
                             <li>S-Bahn, U-Bahn und Tram sind in ihrer Anzahl überschaubar, da besteht die Chance, dass wir vollständig sind</li>
                         </ul>
                     </li>
-                    <li>PTv2:
+                    <li><strong>PTv2:</strong>
                         <ul>
                             <li>wir wissen nicht, welche der Linien schon auf "Public-Transport Version 2" umgestellt sind.</li>
                             <li><a href="https://wiki.openstreetmap.org/wiki/DE:Public_Transport">DE:Public_transport</a>. Den originalen Wortlaut des Proposals findet man unter
@@ -106,14 +104,14 @@
                             </li>
                         </ul>
                     </li>
-                    <li>Korrektheit:
+                    <li><strong>Korrektheit:</strong>
                         <ul>
                             <li>wir wissen nicht, ob die auf PTv2 umgestellten Linien durchgängig und sortiert sind</li>
                             <li>d.h. ob die Ways komplett, in der richtigen Reihenfolge, ohne Lücken, ohne Fortsätze und bei Kreisverkehren korrekt erfasst sind</li>
                             <li>ob die "stop" und "platform" Member komplett und in der richtigen Reihenfolge erfasst sind</li>
                         </ul>
                     </li>
-                    <li>Einheitlichkeit:
+                    <li><strong>Einheitlichkeit:</strong>
                         <ul>
                             <li>wir wissen nicht, ob alle Relationen mit ihren Tags komplett und korrekt sind</li>
                             <li>d.h. mit vorhanden, korrekten und gegebenenfalls einheitlichen "network", "operator",
@@ -121,13 +119,13 @@
                             </li>
                         </ul>
                     </li>
-                    <li>Übersichtlichkeit:
+                    <li><strong>Übersichtlichkeit:</strong>
                         <ul>
                             <li>wir haben keine Seite, auf der uns all das, <strong>vor allem aber die Probleme damit</strong>, übersichtlich angezeigt wird
                             </li>
                         </ul>
                     </li>
-                    <li>Automatisierbarkeit:
+                    <li><strong>Automatisierbarkeit:</strong>
                         <ul>
                             <li>wir haben keine Möglichkeit eine solche Übersichtsseite automatisiert zu erstellen (wöchentlich, ...)
                             </li>
@@ -138,32 +136,32 @@
                     <strong>Ursachen</strong> gibt es viele:
                 </p>
                 <ul>
-                    <li>Vollständigkeit:
+                    <li><strong>Vollständigkeit:</strong>
                         <ul>
                             <li>woher sollen wir die Informationen bekommen? Wir erhalten u.U. vom MVV eine Liste (CSV, ...)</li>
                         </ul>
                     </li>
-                    <li>PTv2:
+                    <li><strong>PTv2:</strong>
                         <ul>
                             <li>einige Linien haben weder "Version" 1 noch 2 als Tag: vergessen, Unkenntnis der Existenz ...</li>
                          </ul>
                     </li>
-                    <li>Korrektheit:
+                    <li><strong>Korrektheit:</strong>
                         <ul>
                             <li>das ist eine mühsame Kleinarbeit, die immer wieder und wieder angestoßen werden muss, da Relationen schnell mal (unbeabsichtigt) mit Lücken "versehen werden", ...</li>
                         </ul>
                     </li>
-                    <li>Einheitlichkeit:
+                    <li><strong>Einheitlichkeit:</strong>
                         <ul>
                             <li>was ist denn der Standard? network=MVV oder network="Münchner Verkehrs- und Tarif-Verbund" und so weiter? <a href="https://wiki.openstreetmap.org/wiki/München/Transportation#Vorschlag_für_vereinheitliches_Tagging">München/Transportation Vorschlag_für_vereinheitliches_Tagging</a></li>
                         </ul>
                     </li>
-                    <li>Übersichtlichkeit:
+                    <li><strong>Übersichtlichkeit:</strong>
                         <ul>
                             <li>Teile der Seite sind schon übersichtlicher gestaltet, wie könnte eine übersichtlichere Seite aussehen (Layout?)</li>
                         </ul>
                     </li>
-                    <li>Automatisierbarkeit:
+                    <li><strong>Automatisierbarkeit:</strong>
                         <ul>
                             <li>da gibt es nichts</li>
                         </ul>
@@ -187,14 +185,8 @@
 
             <h2 id="web">Die Web-site</h2>
             <div class="indent">
-                <p>
-                    Lorem ipsum dolor sit amet, consectetur adipisici elit, …
-                </p>
                 <h3 id="analysislist">Auswertungen</h3>
                 <div class="indent">
-                    <p>
-                        Lorem ipsum dolor sit amet, consectetur adipisici elit, …
-                    </p>
                     <ul>
                         <li>Name</li>
                         <li>City/Region</li>
@@ -208,7 +200,7 @@
                 <h3 id="statistics">Statistiken</h3>
                 <div class="indent">
                     <p>
-                        <a href="/en/statistics.php">Statistiken</a> ... Lorem ipsum dolor sit amet, consectetur adipisici elit, …
+                        <a href="/en/statistics.php">Statistiken</a>
                     </p>
                 </div> <!-- "statistics" -->
             </div> <!-- "web" -->
@@ -218,8 +210,7 @@
             <h2 id="networkroutes">Die zum Verkehrsverbund gehörigen Linien</h2>
             <div class="indent">
                 <p>
-                    <strong>Wichtig: Beachte das Copyright &copy; des Verkehrsverbundes bzw. die Herkunft der Daten!</strong><br /><br />
-                    Lorem ipsum dolor sit amet, consectetur adipisici elit, …
+                    <strong>Wichtig: Beachte das Copyright &copy; des Verkehrsverbundes bzw. die Herkunft der Daten!</strong><br />
                 </p>
                 <p>
                     <strong>Beachte: Die Liste wird unter der <a href="https://www.gnu.org/licenses/gpl.html">GPL 3</a> veröffentlicht.</strong>
@@ -230,15 +221,11 @@
 
             <h2 id="analysis">Die Public Transport Analyse</h2>
             <div class="indent">
-                <p>
-                    Lorem ipsum dolor sit amet, consectetur adipisici elit, …
-                </p>
 
                 <h3 id="routesdescription">Beschreibung der erwarteten Linien</h3>
                 <div class="indent">
                     <p>
-                        <strong>Wichtig: Beachte das Copyright &copy; des Verkehrsverbundes bzw. die Herkunft der Daten!</strong><br /><br />
-                        Lorem ipsum dolor sit amet, consectetur adipisici elit, …
+                        <strong>Wichtig: Beachte das Copyright &copy; des Verkehrsverbundes bzw. die Herkunft der Daten!</strong><br />
                     </p>
                     <p>
                         <strong>Beachte: Die Liste wird unter der <a href="https://www.gnu.org/licenses/gpl.html">GPL 3</a> veröffentlicht.</strong>
@@ -252,32 +239,37 @@
                 <div class="indent">
                     <p>
                         Für den Download der Daten wird das Overpass-API verwendet.
-                        Die Abfrage erfolgt außerhalb des eigentlichen Analysetools durch einen <code>wget</code>-Aufruf unter Linux.<br />
+                        Die Abfrage erfolgt außerhalb des eigentlichen Analysetools durch einen <code>wget</code>-Aufruf unter Linux.
                     </p>
-                    Die Abfrage selber gliedert sich in 3 große Teile:
-
-		            <h4 id="searcharea">Definition des Suchgebietes</h4>
+                    <p>
+                        Die Abfrage selber gliedert sich in 3 große Teile:
+                    </p>
+	                <h4 id="searcharea">Definition des Suchgebietes</h4>
                     <div class="indent">
-                        Folgenden Möglichkeiten gibt es:
-                                <ul>
-                                    <li>Namen der Kreise oder/und Landkreise<br />
-                                        Beispiel: boundary=administrative und admin_level=6 und name~'(Dachau|München|Ebersberg|Erding|Starnberg|Freising|Tölz|Wolfratshausen|Fürstenfeldbruck)'
-                                    </li>
-                                    <li>Name des Regierungsbezirks<br />
-                                        Beispiel: boundary=administrative und admin_level=5 und name='Oberbayern'
-                                    </li>
-                                    <li>Name des Verkehrsverbundes, sofern es dazu einen Relation gibt<br />
-                                        Beispiel: boundary=public_transport und name='Verkehrsverbund Rhein-Sieg'
-                                    </li>
-                                    <li>Oder die Liste von Geokoordinaten eines umschließenden Polygons<br />
-                                        Beispiel, einfaches Rechteck: poly:'48.0770 11.6378 48.0436 11.6378 48.0436 11.7024 48.0770 11.7024'<br />
-                                    </li>
-                                </ul>
-                                    Hinweis: Die Definition mittels poly:'...' ist der aufwändigste aber zugleich auch der sicherste Weg:
-                                <ul>
-                                   <li>er ist eindeutig, denn z.b. einen Landkreis: admin_level=6 mit name="Coburg" mag es weltweit mehrfach geben.</li>
-                                   <li>eine Relation mit type=boundary kann Lücken enthalten, es werden dann keine Daten runter geladen.</li>
-                                </ul>
+                        <p>
+                            Folgenden Möglichkeiten gibt es:
+                        </p>
+                        <ul>
+                            <li>Namen der Kreise oder/und Landkreise<br />
+                                Beispiel: boundary=administrative und admin_level=6 und name~'(Dachau|München|Ebersberg|Erding|Starnberg|Freising|Tölz|Wolfratshausen|Fürstenfeldbruck)'
+                            </li>
+                            <li>Name des Regierungsbezirks<br />
+                                Beispiel: boundary=administrative und admin_level=5 und name='Oberbayern'
+                            </li>
+                            <li>Name des Verkehrsverbundes, sofern es dazu einen Relation gibt<br />
+                                Beispiel: boundary=public_transport und name='Verkehrsverbund Rhein-Sieg'
+                            </li>
+                            <li>Oder die Liste von Geokoordinaten eines umschließenden Polygons<br />
+                                Beispiel, einfaches Rechteck: poly:'48.0770 11.6378 48.0436 11.6378 48.0436 11.7024 48.0770 11.7024'<br />
+                            </li>
+                        </ul>
+                        <p>
+                            Hinweis: Die Definition mittels poly:'...' ist der aufwändigste aber zugleich auch der sicherste Weg:
+                        </p>
+                        <ul>
+                            <li>er ist eindeutig, denn z.b. einen Landkreis: admin_level=6 mit name="Coburg" mag es weltweit mehrfach geben.</li>
+                            <li>eine Relation mit type=boundary kann Lücken enthalten, es werden dann keine Daten runter geladen.</li>
+                        </ul>
 		            </div> <!-- searcharea -->
 
 		            <h4 id="searchdata">Auswahl und Abspeichern aller relevanten Route und deren Route-Master Relationen</h4>
@@ -301,24 +293,15 @@
                 <h3 id="analysissettings">Definition von Auswertungsoptionen</h3>
                 <div class="indent">
                     <p>
-                        Lorem ipsum dolor sit amet, consectetur adipisici elit, …
-                    </p>
-                    <p>
                         Beispiel: Optionen für <a href="https://wiki.openstreetmap.org/wiki/Talk:M%C3%BCnchen/Transportation/Analyse#Auswertungsoptionen">Münchner VerkehrsVerbund</a>
                     </p>
                 </div> <!-- "#analysissettings" -->
 
                 <h3 id="dataanalysis">Analyse der Daten</h3>
                 <div class="indent">
-                    <p>
-                        Lorem ipsum dolor sit amet, consectetur adipisici elit, …
-                    </p>
 
                     <h4 id="analysisdate">Datum der Daten</h4>
                     <div class="indent">
-                        <p>
-                            Lorem ipsum dolor sit amet, consectetur adipisici elit, …
-                        </p>
                         <p>
                             Beispiel: <a href="/results/DE/BY/DE-BY-MVV-Analysis.html#A1">Münchner VerkehrsVerbund</a>
                         </p>
@@ -327,18 +310,12 @@
                     <h4 id="analysisroutes">Überblick über die ÖPNV-Linien ... </h4>
                     <div class="indent">
                         <p>
-                            Lorem ipsum dolor sit amet, consectetur adipisici elit, …
-                        </p>
-                        <p>
                             Beispiel: <a href="/results/DE/BY/DE-BY-MVV-Analysis.html#A2">Münchner VerkehrsVerbund</a>
                         </p>
                     </div> <!-- "analysisroutes" -->
 
                     <h4 id="analysisnotassigned">Nicht eindeutig zugeordnete Linien</h4>
                     <div class="indent">
-                        <p>
-                            Lorem ipsum dolor sit amet, consectetur adipisici elit, …
-                        </p>
                         <p>
                             Beispiel: <a href="/results/DE/SN/DE-SN-VMS-Analysis.html#A3">Verkehrsverbund Mittelsachsen</a>
                         </p>
@@ -401,9 +378,6 @@
                     <h4 id="analysisrelations">Weitere Relationen</h4>
                     <div class="indent">
                         <p>
-                            Lorem ipsum dolor sit amet, consectetur adipisici elit, …
-                        </p>
-                        <p>
                             Dieser Abschnitt enthält weitere Relationen aus dem Umfeld der Linien:
                         </p>
                         <ul>
@@ -417,9 +391,7 @@
                                     <li>solche <strong>Sammlungen sind streng genommen Fehler</strong>, da Relationen keinen Sammlungen darstellen sollen: Relationen sind keine Kategorien</li>
                                 </ul>
                             </li>
-                            <li>Lorem ipsum dolor sit amet, consectetur adipisici elit, …</li>
                         </ul>
-
                         <p>
                             Die Darstellung erfolgt in diesem Abschnitt lediglich mit der Relation-ID und markanten Tags.
                         </p>
@@ -463,15 +435,9 @@
 
                 <h3 id="checks">Prüfungen</h3>
                 <div class="indent">
-                    <p>
-                        Lorem ipsum dolor sit amet, consectetur adipisici elit, …
-                    </p>
 
                     <h4 id="scheme">Verwendetes Schema</h4>
                     <div class="indent">
-                        <p>
-                            Lorem ipsum dolor sit amet, consectetur adipisici elit, …
-                        </p>
                         <p>
                             Siehe: <a href="https://wiki.openstreetmap.org/wiki/User:ToniE/analyze-routes#Verwendetes_Schema">OSM Wiki</a>
                         </p>
@@ -479,18 +445,12 @@
                         <h5 id="deviations">Abweichungen</h5>
                         <div class="indent">
                             <p>
-                                Lorem ipsum dolor sit amet, consectetur adipisici elit, …
-                            </p>
-                            <p>
                                 Siehe: <a href="https://wiki.openstreetmap.org/wiki/User:ToniE/analyze-routes#Abweichungen">OSM Wiki</a>
                             </p>
                         </div> <!-- "deviations" -->
 
                         <h5 id="specials">Besonderheiten</h5>
                         <div class="indent">
-                            <p>
-                                Lorem ipsum dolor sit amet, consectetur adipisici elit, …
-                            </p>
                             <p>
                                 Siehe: <a href="https://wiki.openstreetmap.org/wiki/User:ToniE/analyze-routes#Besonderheiten">OSM Wiki</a>
                             </p>
@@ -500,30 +460,21 @@
                     <h4 id="approach">Vorgehensweise</h4>
                     <div class="indent">
                         <p>
-                            Lorem ipsum dolor sit amet, consectetur adipisici elit, …
-                        </p>
-                        <p>
                             Siehe: <a href="https://wiki.openstreetmap.org/wiki/User:ToniE/analyze-routes#Vorgehensweise">OSM Wiki</a>
                         </p>
                     </div> <!-- "approach" -->
 
                     <h4 id="options">Auswertungsoptionen</h4>
                     <div class="indent">
-                        <p>
-                            Lorem ipsum dolor sit amet, consectetur adipisici elit, …
-                        </p>
 
-<?php include "option-table.inc" ?>
+                        <?php include "option-table.inc" ?>
 
                     </div> <!-- "options" -->
 
                     <h4 id="messages">Meldungen</h4>
                     <div class="indent">
-                        <p>
-                            Lorem ipsum dolor sit amet, consectetur adipisici elit, …
-                        </p>
 
-<?php include "message-table.inc" ?>
+                        <?php include "message-table.inc" ?>
 
                     </div> <!-- "messages" -->
 
@@ -546,26 +497,11 @@
 
             <hr />
 
-            <h2 id="gtfsanalysis">Die GTFS Analyse</h2>
+            <h2 id="code">Der Code</h2>
             <div class="indent">
-                <p>
-                    Lorem ipsum dolor sit amet, consectetur adipisici elit, …
-                </p>
-            </div> <!-- "gtfsanalysis" -->
-
-
-
-                <h2 id="code">Der Code</h2>
-            <div class="indent">
-                <p>
-                    Lorem ipsum dolor sit amet, consectetur adipisici elit, …
-                </p>
 
                 <h3 id="ptna">ptna</h3>
                 <div class="indent">
-                    <p>
-                        Lorem ipsum dolor sit amet, consectetur adipisici elit, …
-                    </p>
                     <p>
                         Siehe: <a href="https://github.com/osm-ToniE/ptna">ptna auf GitHub</a>
                     </p>
@@ -574,18 +510,12 @@
                 <h3 id="ptnanetworks">ptna-networks</h3>
                 <div class="indent">
                     <p>
-                        Lorem ipsum dolor sit amet, consectetur adipisici elit, …
-                    </p>
-                    <p>
                         Siehe: <a href="https://github.com/osm-ToniE/ptna-networks">ptna-networks auf GitHub</a>
                     </p>
                 </div> <!-- "ptnanetworks" -->
 
                 <h3 id="ptnawww">ptna-www</h3>
                 <div class="indent">
-                    <p>
-                        Lorem ipsum dolor sit amet, consectetur adipisici elit, …
-                    </p>
                     <p>
                         Siehe: <a href="https://github.com/osm-ToniE/ptna-www">ptna-www auf GitHub</a>
                     </p>
@@ -594,18 +524,12 @@
                 <h3 id="gtfs">gtfs</h3>
                 <div class="indent">
                     <p>
-                        Lorem ipsum dolor sit amet, consectetur adipisici elit, …
-                    </p>
-                    <p>
                         Siehe: <a href="https://github.com/osm-ToniE/gtfs">gtfs auf GitHub</a>
                     </p>
                 </div> <!-- "gtfs" -->
 
                 <h3 id="gtfsfeeds">gtfs-feeds</h3>
                 <div class="indent">
-                    <p>
-                        Lorem ipsum dolor sit amet, consectetur adipisici elit, …
-                    </p>
                     <p>
                         Siehe: <a href="https://github.com/osm-ToniE/gtfs-feeds">gtfs-feeds auf GitHub</a>
                     </p>
@@ -617,6 +541,6 @@
 
 <?php include "footer.inc" ?>
 
-	</div> <!-- wrapper -->
+      </div> <!-- wrapper -->
     </body>
 </html>
