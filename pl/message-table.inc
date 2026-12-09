@@ -38,7 +38,7 @@
                 <td class="message-image"></td>
             </tr>
             <tr class="message-tablerow">
-                <td class="message-text">&#039;%s&#039; = &#039;%s&#039; of Route does not fit to &#039;%s&#039; = &#039;%s&#039; of Route-Master: %s</td>
+                <td class="message-text">&#039;%s&#039; = &#039;%s&#039; of Route does not match &#039;%s&#039; = &#039;%s&#039; of Route-Master: %s</td>
                 <td class="message-type">Błędy</td>
                 <td class="message-option"></td>
                 <td class="message-description"></td>
@@ -134,7 +134,7 @@
                 <td class="message-image"></td>
             </tr>
             <tr class="message-tablerow">
-                <td class="message-text">&#039;network&#039; = &#039;%s&#039; of Route does not fit to &#039;network&#039; = &#039;%s&#039; of Route-Master: %s</td>
+                <td class="message-text">&#039;network&#039; = &#039;%s&#039; of Route does not match &#039;network&#039; = &#039;%s&#039; of Route-Master: %s</td>
                 <td class="message-type">Błędy</td>
                 <td class="message-option"></td>
                 <td class="message-description"></td>
@@ -190,7 +190,7 @@
                 <td class="message-image"></td>
             </tr>
             <tr class="message-tablerow">
-                <td class="message-text">&#039;operator&#039; = &#039;%s&#039; of Route does not fit to &#039;operator&#039; = &#039;%s&#039; of Route-Master: %s</td>
+                <td class="message-text">&#039;operator&#039; = &#039;%s&#039; of Route does not match &#039;operator&#039; = &#039;%s&#039; of Route-Master: %s</td>
                 <td class="message-type">Błędy</td>
                 <td class="message-option"></td>
                 <td class="message-description"></td>
@@ -230,7 +230,7 @@
                 <td class="message-image"></td>
             </tr>
             <tr class="message-tablerow">
-                <td class="message-text">&#039;route&#039; = &#039;%s&#039; of Route does not fit to &#039;route_master&#039; = &#039;%s&#039; of Route-Master: %s</td>
+                <td class="message-text">&#039;route&#039; = &#039;%s&#039; of Route does not match &#039;route_master&#039; = &#039;%s&#039; of Route-Master: %s</td>
                 <td class="message-type">Błędy</td>
                 <td class="message-option"></td>
                 <td class="message-description"></td>
