@@ -3134,16 +3134,6 @@
                 echo '                        </tr>' . "\n";
 
                 echo '                        <tr class="statistics-tablerow">' . "\n";
-                echo '                            <td class="gtfs-name">Download Date</td>' . "\n";
-                if ( isset($ptna["release_url"]) && $ptna["release_url"] ) {
-                    echo '                            <td class="gtfs-text">' . htmlspecialchars($ptna["prepared"])   . '</td>' . "\n";
-                } else {
-                    echo '                            <td class="gtfs-text">&nbsp;</td>' . "\n";
-                }
-                echo '                            <td class="gtfs-text">"prepared"</td>' . "\n";
-                echo '                        </tr>' . "\n";
-
-                echo '                        <tr class="statistics-tablerow">' . "\n";
                 echo '                            <td class="gtfs-name">Publisher\'s License</td>' . "\n";
                 if ( isset($ptna["original_license_url"]) && $ptna["original_license_url"] ) {
                     echo '                            <td class="gtfs-text">';
