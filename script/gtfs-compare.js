@@ -2,9 +2,10 @@
 //
 //
 
-const DEFAULT_OVERPASS_SERVER = 'https://overpass-api.de/api/interpreter';
-const OVERPASS_API_URL_PREFIX = '?data=[out:json];relation(';
-const OVERPASS_API_URL_SUFFIX = ');(._;>>;);out;';
+const DEFAULT_OVERPASS_SERVER     = 'https://overpass-api.de/api/interpreter';
+const ALTERNATIVE_OVERPASS_SERVER = 'https://ptnaosmde.r.hopapi.net/api/interpreter';
+const OVERPASS_API_URL_PREFIX     = '?data=[out:json];relation(';
+const OVERPASS_API_URL_SUFFIX     = ');(._;>>;);out;';
 
 const PTNA_API_URL = '/api/gtfs.php';
 
@@ -695,7 +696,8 @@ async function download_right_data() {
 
     if ( relation_id !== '' ) {
         if ( relation_id.match(/^\d+$/) ) {
-            var url  = `${DEFAULT_OVERPASS_SERVER}${OVERPASS_API_URL_PREFIX}${relation_id}${OVERPASS_API_URL_SUFFIX}`;
+            // var url  = `${DEFAULT_OVERPASS_SERVER}${OVERPASS_API_URL_PREFIX}${relation_id}${OVERPASS_API_URL_SUFFIX}`;
+            var url  = `${ALTERNATIVE_OVERPASS_SERVER}${OVERPASS_API_URL_PREFIX}${relation_id}${OVERPASS_API_URL_SUFFIX}`;
             const d = new Date();
             downloadstartms = d.getTime();
 
@@ -705,7 +707,7 @@ async function download_right_data() {
             dSpanRight.innerHTML     = '<img src="/img/LoadingBar.gif" alt="Progress" height="16" width="160"/>';
 
             try {
-                const response = await fetch(url);
+                const response = await fetch( url, { method: "GET", headers: { "Referer": "https://ptna.openstreetmap.de" } } );
 
                 if ( response.ok ) {
                     const JsonResp = await response.json();
@@ -1578,10 +1580,13 @@ function htmlEscape( str ) {
 
 function downloadRelationSync( relation_id, lor ) {
 
-    var url     = `${DEFAULT_OVERPASS_SERVER}${OVERPASS_API_URL_PREFIX}${relation_id}${OVERPASS_API_URL_SUFFIX}`;
+    // var url     = `${DEFAULT_OVERPASS_SERVER}${OVERPASS_API_URL_PREFIX}${relation_id}${OVERPASS_API_URL_SUFFIX}`;
+    var url     = `${ALTERNATIVE_OVERPASS_SERVER}${OVERPASS_API_URL_PREFIX}${relation_id}${OVERPASS_API_URL_SUFFIX}`;
     var request = new XMLHttpRequest();
     console.log( "downloadRelationSync(" + id + "," + lor + ") -> " + url );
     request.open( "GET", url, false );
+    request.setRequestHeader( "Referer", "https://ptna.openstreetmap.de" );
+    // request.setRequestHeader( "User-Agent", "JavaScript from https://ptna.openstreetmap.de" );
     request.onreadystatechange = function() {
         if ( request.readyState === 4 ) {
             if ( request.status === 200 ) {

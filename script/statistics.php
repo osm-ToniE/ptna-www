@@ -227,6 +227,7 @@
         if ( file_exists($logfilename) ) {
             $lines = file( $logfilename, FILE_IGNORE_NEW_LINES  );
             foreach ( $lines as $line ) {
+                $line = preg_replace( '/:\/\/.*\/api\/interpreter\?data/',   '://$PTNA_OVERPASS_API_SERVER/api/interpreter?data',  $line );
                 $line = preg_replace( '/\/osm\/ptna\/work/',   '$WORK_LOC',  $line );
                 $line = preg_replace( '/\/osm\/ptna\/www/',    '$WWW_LOC',   $line );
                 $line = preg_replace( '/\/osm\/ptna/',         '$PTNA_LOC',  $line );
@@ -252,6 +253,7 @@
                 $lines = file( $logfilename, FILE_IGNORE_NEW_LINES  );
                 foreach ( $lines as $line ) {
                     $line = preg_replace( '/ MULTIPOLYGON\(\(\(.*/', ' MULTIPOLYGON(((...)))',  $line );
+                    $line = preg_replace( '/:\/\/.*\/api\/interpreter\?data/',   '://$PTNA_OVERPASS_API_SERVER/api/interpreter?data',  $line );
                     $line = preg_replace( '/\/osm\/ptna\/work/',     '$WORK_LOC',               $line );
                     $line = preg_replace( '/\/osm\/ptna\/www/',      '$WWW_LOC',                $line );
                     $line = preg_replace( '/\/osm\/ptna/',           '$PTNA_LOC',               $line );
@@ -271,6 +273,7 @@
                 $lines = file( $logfilename, FILE_IGNORE_NEW_LINES  );
                 foreach ( $lines as $line ) {
                     $line = preg_replace( '/ MULTIPOLYGON\(\(\(.*/', ' MULTIPOLYGON(((...)))',  $line );
+                    $line = preg_replace( '/:\/\/.*\/api\/interpreter\?data/',   '://$PTNA_OVERPASS_API_SERVER/api/interpreter?data',  $line );
                     $line = preg_replace( '/\/osm\/ptna\/work/',     '$WORK_LOC',               $line );
                     $line = preg_replace( '/\/osm\/ptna\/www/',      '$WWW_LOC',                $line );
                     $line = preg_replace( '/\/osm\/ptna/',           '$PTNA_LOC',               $line );
@@ -297,6 +300,7 @@
                 $lines = file( $logfilename, FILE_IGNORE_NEW_LINES  );
                 foreach ( $lines as $line ) {
                     $line = preg_replace( '/ MULTIPOLYGON\(\(\(.*/', ' MULTIPOLYGON(((...)))',  $line );
+                    $line = preg_replace( '/:\/\/.*\/api\/interpreter\?data/',   '://$PTNA_OVERPASS_API_SERVER/api/interpreter?data',  $line );
                     $line = preg_replace( '/\/osm\/ptna\/work/',     '$WORK_LOC',               $line );
                     $line = preg_replace( '/\/osm\/ptna\/www/',      '$WWW_LOC',                $line );
                     $line = preg_replace( '/\/osm\/ptna/',           '$PTNA_LOC',               $line );
@@ -322,6 +326,7 @@
             if ( file_exists($logfilename) ) {
                 $lines = file( $logfilename, FILE_IGNORE_NEW_LINES  );
                 foreach ( $lines as $line ) {
+                    $line = preg_replace( '/:\/\/.*\/api\/interpreter\?data/',   '://$PTNA_OVERPASS_API_SERVER/api/interpreter?data',  $line );
                     $line = preg_replace( '/\/osm\/ptna\/work/',   '$WORK_LOC',  $line );
                     $line = preg_replace( '/\/osm\/ptna\/www/',    '$WWW_LOC',   $line );
                     $line = preg_replace( '/\/osm\/ptna/',         '$PTNA_LOC',  $line );
@@ -347,6 +352,7 @@
             if ( file_exists($logfilename) ) {
                 $lines = file( $logfilename, FILE_IGNORE_NEW_LINES  );
                 foreach ( $lines as $line ) {
+                    $line = preg_replace( '/:\/\/.*\/api\/interpreter\?data/',   '://$PTNA_OVERPASS_API_SERVER/api/interpreter?data',  $line );
                     $line = preg_replace( '/\/osm\/ptna\/work/',   '$WORK_LOC',  $line );
                     $line = preg_replace( '/\/osm\/ptna\/www/',    '$WWW_LOC',   $line );
                     $line = preg_replace( '/\/osm\/ptna/',         '$PTNA_LOC',  $line );
@@ -372,6 +378,7 @@
             if ( file_exists($logfilename) ) {
                 $lines = file( $logfilename, FILE_IGNORE_NEW_LINES  );
                 foreach ( $lines as $line ) {
+                    $line = preg_replace( '/:\/\/.*\/api\/interpreter\?data/',   '://$PTNA_OVERPASS_API_SERVER/api/interpreter?data',  $line );
                     $line = preg_replace( '/\/osm\/ptna\/work/',   '$WORK_LOC',  $line );
                     $line = preg_replace( '/\/osm\/ptna\/www/',    '$WWW_LOC',   $line );
                     $line = preg_replace( '/\/osm\/ptna/',         '$PTNA_LOC',  $line );
