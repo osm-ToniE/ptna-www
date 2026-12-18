@@ -515,7 +515,7 @@
                     $outerrow['agency_name'] = isset($agency['agency_name']) ? $agency['agency_name'] : '';
                     $sql_trips  = sprintf( "SELECT * FROM trips WHERE route_id='%s';", SQLite3::escapeString($outerrow["route_id"]) );
                     $tripresult = $db->query( $sql_trips );
-                    $min_start_date     = '20500101';
+                    $min_start_date     = '29991231';
                     $max_end_date       = '19700101';
                     $number_of_variants = 0;
                     $route_stop_id_array = array();
@@ -552,7 +552,7 @@
                         array_push($route_stop_name_md5_array,md5(implode(';',$trip_stop_name_array)));
                         array_push($route_stop_pos_md5_array, md5(implode(';',$trip_stop_pos_array)));
                     }
-                    $outerrow['min_start_date']               = $min_start_date != '20500101' ? $min_start_date : '';
+                    $outerrow['min_start_date']               = $min_start_date != '29991231' ? $min_start_date : '';
                     if ( preg_match( "/^(\d{4})(\d{2})(\d{2})$/", $outerrow['min_start_date'], $parts ) ) {
                         $outerrow['min_start_date'] = $parts[1] . '-' . $parts[2] . '-' . $parts[3];
                     }

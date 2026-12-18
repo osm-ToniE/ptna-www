@@ -915,11 +915,11 @@
 
                         $innerresult = $db->query( $sql );
 
-                        if ( isset($outerrow['min_start_date']) && isset($outerrow['max_end_date']) ) {  # from ptna_routes, filled during gtfs-aggregation.pl
-                            $min_start_date = $outerrow["min_start_date"];
-                            $max_end_date   = $outerrow["max_end_date"];
+                        if ( isset($outerrow['start_date']) && isset($outerrow['end_date']) ) {  # from ptna_routes, filled during gtfs-aggregation.pl
+                            $min_start_date = $outerrow["start_date"];
+                            $max_end_date   = $outerrow["end_date"];
                         } else {
-                            $min_start_date = '20500101';
+                            $min_start_date = '29991231';
                             $max_end_date   = '19700101';
                             while ( $innerrow=$innerresult->fetchArray(SQLITE3_ASSOC) ) {
                                 $start_end_array = GetStartEndDateAndRidesOfIdenticalTrips( $db, $innerrow["trip_id"], False );
@@ -1952,7 +1952,7 @@
 
         $return_array = array();
 
-        $return_array["start_date"] = '20500101';
+        $return_array["start_date"] = '29991231';
         $return_array["end_date"]   = '19700101';
         if ( $get_rides ) {
             $return_array["rides"]     = -1;
