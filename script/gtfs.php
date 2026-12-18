@@ -3893,7 +3893,7 @@
                         $sql = '';
 
                         if ( $topic ) {
-                            if ( $col_name[$topic] ) {
+                            if ( isset($col_name[$topic]) && $col_name[$topic] ) {
                                 $sql = sprintf( "SELECT             routes.route_id,routes.route_short_name,ptna_trips_comments.trip_id,%s
                                                  FROM               ptna_trips_comments
                                                  JOIN               trips              ON   ptna_trips_comments.trip_id = trips.trip_id
