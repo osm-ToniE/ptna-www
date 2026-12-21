@@ -326,14 +326,6 @@
                 <td class="message-image"></td>
             </tr>
             <tr class="message-tablerow">
-                <td class="message-text">Deprecated GTFS key &#039;%s&#039;. For valid key names, see the</td>
-                <td class="message-type">Fehler</td>
-                <td class="message-option"></td>
-                <td class="message-description"></td>
-                <td class="message-fix"></td>
-                <td class="message-image"></td>
-            </tr>
-            <tr class="message-tablerow">
                 <td class="message-text">Der Wert von &#039;%s&#039; (= &#039;%s&#039;) sollte im ISO 8601 Format angegeben werden: JJJJ-MM-TT</td>
                 <td class="message-type">Anmerkungen</td>
                 <td class="message-option"></td>
@@ -454,14 +446,6 @@
                 <td class="message-image"></td>
             </tr>
             <tr class="message-tablerow">
-                <td class="message-text">Invalid GTFS key &#039;%s&#039;. For valid key names, see the</td>
-                <td class="message-type">Fehler</td>
-                <td class="message-option"></td>
-                <td class="message-description"></td>
-                <td class="message-fix"></td>
-                <td class="message-image"></td>
-            </tr>
-            <tr class="message-tablerow">
                 <td class="message-text">Invalid GTFS key &#039;%s&#039;. This key must not have any feed code as suffix.</td>
                 <td class="message-type">Fehler</td>
                 <td class="message-option"></td>
@@ -495,14 +479,6 @@
             </tr>
             <tr class="message-tablerow">
                 <td class="message-text">Mixed use of GTFS keys with and without feed code as suffix. E.g.: &#039;%s&#039; and &#039;%s&#039;.</td>
-                <td class="message-type">Fehler</td>
-                <td class="message-option"></td>
-                <td class="message-description"></td>
-                <td class="message-fix"></td>
-                <td class="message-image"></td>
-            </tr>
-            <tr class="message-tablerow">
-                <td class="message-text">Orphaned GTFS key &#039;%s&#039; = &#039;%s&#039; with no other GTFS-specific information.</td>
                 <td class="message-type">Fehler</td>
                 <td class="message-option"></td>
                 <td class="message-description"></td>
@@ -1567,6 +1543,30 @@
             </tr>
             <tr class="message-tablerow">
                 <td class="message-text">Route: verdächtige Beschränkung (%s) auf Weg. Prüfe, ob das nicht &#039;%s:lanes%s&#039;=&#039;%s&#039; sein sollte</td>
+                <td class="message-type">Fehler</td>
+                <td class="message-option"></td>
+                <td class="message-description"></td>
+                <td class="message-fix"></td>
+                <td class="message-image"></td>
+            </tr>
+            <tr class="message-tablerow">
+                <td class="message-text">Ungültiger GTFS-Schlüssel &#039;%s&#039;. Für gültige Schlüssel siehe</td>
+                <td class="message-type">Fehler</td>
+                <td class="message-option"></td>
+                <td class="message-description"></td>
+                <td class="message-fix"></td>
+                <td class="message-image"></td>
+            </tr>
+            <tr class="message-tablerow">
+                <td class="message-text">Veralteter GTFS-Schlüssel &#039;%s&#039;. Für gültige Schlüssel siehe</td>
+                <td class="message-type">Fehler</td>
+                <td class="message-option"></td>
+                <td class="message-description"></td>
+                <td class="message-fix"></td>
+                <td class="message-image"></td>
+            </tr>
+            <tr class="message-tablerow">
+                <td class="message-text">Verwaister GTFS-Schlüssel &#039;%s&#039; = &#039;%s&#039; ohne weitere GTFS-spezifische Informationen.</td>
                 <td class="message-type">Fehler</td>
                 <td class="message-option"></td>
                 <td class="message-description"></td>
