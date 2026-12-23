@@ -3969,18 +3969,18 @@
         $R  =   6378137;
 
         //offsets in meters
-        $dn = $offset;
-        $de = $offset;
+        $dn = floatval($offset);
+        $de = floatval($offset);
 
         //Coordinate offsets in radians
         $dLat = $dn/$R;
-        $dLon = $de/($R*cos(pi()*$lat/180));
+        $dLon = $de/($R*cos(pi()*floatval($lat)/180));
 
         //OffsetPosition, decimal degrees
-        $bbox['top']    = $lat + $dLat * 180/pi();
-        $bbox['right']  = $lon + $dLon * 180/pi();
-        $bbox['bottom'] = $lat - $dLat * 180/pi();
-        $bbox['left']   = $lon - $dLon * 180/pi() ;
+        $bbox['top']    = floatval($lat) + $dLat * 180/pi();
+        $bbox['right']  = floatval($lon) + $dLon * 180/pi();
+        $bbox['bottom'] = floatval($lat) - $dLat * 180/pi();
+        $bbox['left']   = floatval($lon) - $dLon * 180/pi() ;
 
         return $bbox;
     }
