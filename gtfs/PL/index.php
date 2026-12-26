@@ -23,9 +23,20 @@
                     </thead>
                     <tbody>
 <?php
+    $duration += CreateGtfsEntry( "PL-04-MZK-Torun" );
+    $duration += CreateGtfsEntry( "PL-04-ZDMiKP-Bydgoszcz" );
+    $duration += CreateGtfsEntry( "PL-06-ZDiTM-Lublin" );
+    $duration += CreateGtfsEntry( "PL-08-MZK-Gorzow-Wielkopolski" );
+    $duration += CreateGtfsEntry( "PL-14-MZDiK-Radom" );
     $duration += CreateGtfsEntry( "PL-14-ZTM-Warszawa" );
+    $duration += CreateGtfsEntry( "PL-14-WKD" );
+    $duration += CreateGtfsEntry( "PL-18-ZTM-Rzeszow" );
+    $duration += CreateGtfsEntry( "PL-22-MZK-Wejherowo" );
     $duration += CreateGtfsEntry( "PL-24-Koleje-Slaskie" );
     $duration += CreateGtfsEntry( "PL-24-ZTM-Katowice" );
+    $duration += CreateGtfsEntry( "PL-26-ZTM-Kielce" );
+    $duration += CreateGtfsEntry( "PL-28-MZK-Elk" );
+    $duration += CreateGtfsEntry( "PL-28-ZKM-Elblag" );
 ?>
                     </tbody>
                 </table>
