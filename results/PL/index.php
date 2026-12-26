@@ -24,9 +24,20 @@
                 <tbody>
 
                 <?php CreateNewFullEntry( "PL-02-MPK-Wroclaw", "pl_PL", $t->trans("configuration") ); ?>
-                <?php CreateNewFullEntry( "PL-14-ZTM-Warszawa", "pl_PL", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "PL-04-MZK-Torun", "pl_PL", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "PL-04-ZDMiKP-Bydgoszcz", "pl_PL", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "PL-06-ZDiTM-Lublin", "pl_PL", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "PL-08-MZK-Gorzow-Wielkopolski", "pl_PL", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "PL-14-MZDiK-Radom", "pl_PL", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "PL-14-WKD", "pl_PL", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "PL-14-ZTM-Warszawa" ,"pl_PL", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "PL-18-ZTM-Rzeszow" ,"pl_PL", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "PL-22-MZK-Wejherowo" ,"pl_PL", $t->trans("configuration") ); ?>
                 <?php CreateNewFullEntry( "PL-24-Koleje-Slaskie", "pl_PL", $t->trans("configuration") ); ?>
                 <?php CreateNewFullEntry( "PL-24-Transport-GZM", "pl_PL", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "PL-26-ZTM-Kielce" ,"pl_PL", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "PL-28-MZK-Elk" ,"pl_PL", $t->trans("configuration") ); ?>
+                <?php CreateNewFullEntry( "PL-28-ZKM-Elblag" ,"pl_PL", $t->trans("configuration") ); ?>
 
                 </tbody>
             </table>
